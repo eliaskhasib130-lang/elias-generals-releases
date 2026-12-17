@@ -1,409 +1,38 @@
 {
- "version": 1,
+ "version": 3,
  "mods": [
   {
    "id": "shockwave",
    "name": "ShockWave",
    "version": "1.201",
-   "description": "Three new generals and 100+ new units. The classic Zero Hour expansion mod by SWR Productions.",
+   "badge": "Total conversion",
+   "description": "New generals, units and balance for Zero Hour.",
+   "descriptionAr": "جنرالات ووحدات وتوازن جديد لزيرو آور.",
    "folder": "ShockWave",
-   "files": [
-    {
-     "path": "!0Shwpatch.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%210Shwpatch.gib",
-     "size": 631247
-    },
-    {
-     "path": "!Shw2DArt.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21Shw2DArt.gib",
-     "size": 70945824
-    },
-    {
-     "path": "!ShwAudio.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21ShwAudio.gib",
-     "size": 102786141
-    },
-    {
-     "path": "!ShwTextures.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21ShwTextures.gib",
-     "size": 67030214
-    },
-    {
-     "path": "!ShwVoice.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21ShwVoice.gib",
-     "size": 77145052
-    },
-    {
-     "path": "!ShwW3D.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21ShwW3D.gib",
-     "size": 123908460
-    },
-    {
-     "path": "!Shw_Challenge.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21Shw_Challenge.gib",
-     "size": 4753903
-    },
-    {
-     "path": "!Shw_ini.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21Shw_ini.gib",
-     "size": 25549672
-    },
-    {
-     "path": "!Shw_maps.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21Shw_maps.gib",
-     "size": 31714721
-    },
-    {
-     "path": "!Shw_scripts.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21Shw_scripts.gib",
-     "size": 3030411
-    },
-    {
-     "path": "!Shw_wnd.gib",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/%21Shw_wnd.gib",
-     "size": 8459572
-    },
-    {
-     "path": "Data/Movies/Comp_ArmourGen_000.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Comp_ArmourGen_000.bik",
-     "size": 562992
-    },
-    {
-     "path": "Data/Movies/Comp_ArmourGen_inv_000.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Comp_ArmourGen_inv_000.bik",
-     "size": 564064
-    },
-    {
-     "path": "Data/Movies/Comp_SalvageGen_000.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Comp_SalvageGen_000.bik",
-     "size": 562132
-    },
-    {
-     "path": "Data/Movies/Comp_SalvageGen_inv_000.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Comp_SalvageGen_inv_000.bik",
-     "size": 562752
-    },
-    {
-     "path": "Data/Movies/Comp_Shw_LaserGen_000.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Comp_Shw_LaserGen_000.bik",
-     "size": 469904
-    },
-    {
-     "path": "Data/Movies/Comp_Shw_LaserGen_inv_000.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Comp_Shw_LaserGen_inv_000.bik",
-     "size": 468376
-    },
-    {
-     "path": "Data/Movies/Comp_Shw_StealthGen_000.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Comp_Shw_StealthGen_000.bik",
-     "size": 562560
-    },
-    {
-     "path": "Data/Movies/Comp_Shw_StealthGen_inv_000.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Comp_Shw_StealthGen_inv_000.bik",
-     "size": 562900
-    },
-    {
-     "path": "Data/Movies/GC_Background.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/GC_Background.bik",
-     "size": 149700
-    },
-    {
-     "path": "Data/Movies/SW_GC_Background.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/SW_GC_Background.bik",
-     "size": 192896
-    },
-    {
-     "path": "Data/Movies/Shw_Intro.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/Shw_Intro.bik",
-     "size": 4805612
-    },
-    {
-     "path": "Data/Movies/VS_small.bik",
-     "url": "https://gen.insave.ovh/shockwave/shockwave-individual-files/Data/Movies/VS_small.bik",
-     "size": 310128
-    }
-   ],
-   "zipUrl": "",
-   "zipSize": 0,
-   "blocked": "",
-   "size": 525729233,
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ShockWave-1.201.zip",
+   "archiveSize": 330881755,
    "addons": [
     {
-     "id": "shockwave-spe",
+     "id": "shockwave-singleplayer",
      "name": "ShockWave Single Player Experience",
      "version": "2.1.3",
-     "description": "Full campaigns and challenge missions for ShockWave.",
-     "folder": "ShockWave Single Player Experience",
-     "files": [
-      {
-       "path": "!!ShwAudio.big",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/%21%21ShwAudio.big",
-       "size": 371957538
-      },
-      {
-       "path": "!!Shw_Challenge.big",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/%21%21Shw_Challenge.big",
-       "size": 22211991
-      },
-      {
-       "path": "!!Shw_ini.big",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/%21%21Shw_ini.big",
-       "size": 25951512
-      },
-      {
-       "path": "Data/Movies/China01_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/China01_Final_00s.bik",
-       "size": 9462664
-      },
-      {
-       "path": "Data/Movies/China02_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/China02_Final_00s.bik",
-       "size": 9416184
-      },
-      {
-       "path": "Data/Movies/China03_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/China03_Final_00s.bik",
-       "size": 9466800
-      },
-      {
-       "path": "Data/Movies/China04_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/China04_Final_00s.bik",
-       "size": 9304904
-      },
-      {
-       "path": "Data/Movies/China05_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/China05_Final_00s.bik",
-       "size": 9434164
-      },
-      {
-       "path": "Data/Movies/China06_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/China06_Final_00s.bik",
-       "size": 9484312
-      },
-      {
-       "path": "Data/Movies/China07_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/China07_Final_00s.bik",
-       "size": 9480224
-      },
-      {
-       "path": "Data/Movies/GLA01_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/GLA01_Final_00s.bik",
-       "size": 9380716
-      },
-      {
-       "path": "Data/Movies/GLA02_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/GLA02_Final_00s.bik",
-       "size": 9434596
-      },
-      {
-       "path": "Data/Movies/GLA03_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/GLA03_Final_00s.bik",
-       "size": 9366612
-      },
-      {
-       "path": "Data/Movies/GLA04_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/GLA04_Final_00s.bik",
-       "size": 9479028
-      },
-      {
-       "path": "Data/Movies/GLA05_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/GLA05_Final_00s.bik",
-       "size": 9476400
-      },
-      {
-       "path": "Data/Movies/GLA06_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/GLA06_Final_00s.bik",
-       "size": 9380596
-      },
-      {
-       "path": "Data/Movies/GLA07_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/GLA07_Final_00s.bik",
-       "size": 9314264
-      },
-      {
-       "path": "Data/Movies/GLA08_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/GLA08_Final_00s.bik",
-       "size": 9454488
-      },
-      {
-       "path": "Data/Movies/USA01_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/USA01_Final_00s.bik",
-       "size": 9440016
-      },
-      {
-       "path": "Data/Movies/USA02_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/USA02_Final_00s.bik",
-       "size": 9484920
-      },
-      {
-       "path": "Data/Movies/USA03_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/USA03_Final_00s.bik",
-       "size": 9358748
-      },
-      {
-       "path": "Data/Movies/USA04_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/USA04_Final_00s.bik",
-       "size": 9416664
-      },
-      {
-       "path": "Data/Movies/USA06_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/USA06_Final_00s.bik",
-       "size": 9258892
-      },
-      {
-       "path": "Data/Movies/USA07_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/USA07_Final_00s.bik",
-       "size": 9466124
-      },
-      {
-       "path": "Data/Movies/USA08_Final_00s.bik",
-       "url": "https://gen.insave.ovh/shspe/Shockwave%20Single%20Player%20Experience/Data/Movies/USA08_Final_00s.bik",
-       "size": 9420052
-      }
-     ],
-     "zipUrl": "",
-     "zipSize": 0,
-     "blocked": "",
-     "size": 627302409
+     "badge": "Add-on",
+     "description": "Campaigns and challenges for ShockWave. Needs ShockWave. Do not use with Chaos.",
+     "descriptionAr": "مهمات وتحديات لشوك ويف. يحتاج شوك ويف. لا تستخدمه مع كيوس.",
+     "folder": "ShockWave Single Player",
+     "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ShockWave-SinglePlayer-2.1.3.zip",
+     "archiveSize": 344206352
     },
     {
      "id": "shockwave-chaos",
      "name": "ShockWave Chaos",
      "version": "Update 49",
-     "description": "Chaos version of ShockWave with stronger units and powers. Large download.",
+     "badge": "Add-on",
+     "description": "Crazy fun version of ShockWave. Needs ShockWave. Do not use with Single Player.",
+     "descriptionAr": "نسخة مجنونة وممتعة من شوك ويف. يحتاج شوك ويف. لا تستخدمه مع اللاعب الفردي.",
      "folder": "ShockWave Chaos",
-     "files": [
-      {
-       "path": "!0Shwpatch.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%210Shwpatch.big",
-       "size": 631247
-      },
-      {
-       "path": "!ChaosArt.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21ChaosArt.big",
-       "size": 79559576
-      },
-      {
-       "path": "!ChaosAudio.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21ChaosAudio.big",
-       "size": 126910086
-      },
-      {
-       "path": "!Shw2DArt.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21Shw2DArt.big",
-       "size": 70945824
-      },
-      {
-       "path": "!ShwAudio.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21ShwAudio.big",
-       "size": 175749092
-      },
-      {
-       "path": "!ShwTextures.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21ShwTextures.big",
-       "size": 124508731
-      },
-      {
-       "path": "!ShwVoice.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21ShwVoice.big",
-       "size": 77145052
-      },
-      {
-       "path": "!ShwW3D.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21ShwW3D.big",
-       "size": 123908460
-      },
-      {
-       "path": "!Shw_Challenge.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21Shw_Challenge.big",
-       "size": 10291959
-      },
-      {
-       "path": "!Shw_ini.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21Shw_ini.big",
-       "size": 33107076
-      },
-      {
-       "path": "!Shw_maps.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21Shw_maps.big",
-       "size": 31714721
-      },
-      {
-       "path": "!Shw_scripts.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21Shw_scripts.big",
-       "size": 3030411
-      },
-      {
-       "path": "!Shw_wnd.big",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/%21Shw_wnd.big",
-       "size": 8459572
-      },
-      {
-       "path": "Data/Movies/Comp_ArmourGen_000.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Comp_ArmourGen_000.bik",
-       "size": 562992
-      },
-      {
-       "path": "Data/Movies/Comp_ArmourGen_inv_000.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Comp_ArmourGen_inv_000.bik",
-       "size": 564064
-      },
-      {
-       "path": "Data/Movies/Comp_SalvageGen_000.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Comp_SalvageGen_000.bik",
-       "size": 562132
-      },
-      {
-       "path": "Data/Movies/Comp_SalvageGen_inv_000.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Comp_SalvageGen_inv_000.bik",
-       "size": 562752
-      },
-      {
-       "path": "Data/Movies/Comp_Shw_LaserGen_000.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Comp_Shw_LaserGen_000.bik",
-       "size": 469904
-      },
-      {
-       "path": "Data/Movies/Comp_Shw_LaserGen_inv_000.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Comp_Shw_LaserGen_inv_000.bik",
-       "size": 468376
-      },
-      {
-       "path": "Data/Movies/Comp_Shw_StealthGen_000.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Comp_Shw_StealthGen_000.bik",
-       "size": 562560
-      },
-      {
-       "path": "Data/Movies/Comp_Shw_StealthGen_inv_000.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Comp_Shw_StealthGen_inv_000.bik",
-       "size": 562900
-      },
-      {
-       "path": "Data/Movies/GC_Background.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/GC_Background.bik",
-       "size": 149700
-      },
-      {
-       "path": "Data/Movies/SW_GC_Background.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/SW_GC_Background.bik",
-       "size": 192896
-      },
-      {
-       "path": "Data/Movies/Shw_Intro.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/Shw_Intro.bik",
-       "size": 4805612
-      },
-      {
-       "path": "Data/Movies/VS_small.bik",
-       "url": "https://gen.insave.ovh/shockwavechaos/scm/Data/Movies/VS_small.bik",
-       "size": 310128
-      }
-     ],
-     "zipUrl": "",
-     "zipSize": 0,
-     "blocked": "",
-     "size": 875735823
+     "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/SHWGoodBalanceModdb.zip",
+     "archiveSize": 389375473
     }
    ]
   },
@@ -411,322 +40,59 @@
    "id": "rotr",
    "name": "Rise of the Reds",
    "version": "1.87 Public Build 2.0",
-   "description": "Russia and the ECA join the war, with naval combat and new generals.",
+   "badge": "Total conversion",
+   "description": "Russia and ECA factions, new units and maps.",
+   "descriptionAr": "فصائل روسيا وأوروبا، وحدات وخرائط جديدة.",
    "folder": "Rise of the Reds",
-   "files": [
-    {
-     "path": "!!!Rotr_Intrnl_AI.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21%21%21Rotr_Intrnl_AI.gib",
-     "size": 2155222
-    },
-    {
-     "path": "!!!Rotr_Intrnl_Eng.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21%21%21Rotr_Intrnl_Eng.gib",
-     "size": 795953
-    },
-    {
-     "path": "!!!Rotr_Intrnl_INI.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21%21%21Rotr_Intrnl_INI.gib",
-     "size": 24208778
-    },
-    {
-     "path": "!!!Rotr_Intrnl_Main.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21%21%21Rotr_Intrnl_Main.gib",
-     "size": 254177747
-    },
-    {
-     "path": "!!Rotr_Patch.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21%21Rotr_Patch.gib",
-     "size": 78325819
-    },
-    {
-     "path": "!Rotr_2D.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_2D.gib",
-     "size": 82451364
-    },
-    {
-     "path": "!Rotr_AI.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_AI.gib",
-     "size": 1826290
-    },
-    {
-     "path": "!Rotr_Audio.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_Audio.gib",
-     "size": 183129794
-    },
-    {
-     "path": "!Rotr_Blckr.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_Blckr.gib",
-     "size": 3924
-    },
-    {
-     "path": "!Rotr_English.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_English.gib",
-     "size": 3119912
-    },
-    {
-     "path": "!Rotr_Maps.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_Maps.gib",
-     "size": 29175540
-    },
-    {
-     "path": "!Rotr_Music.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_Music.gib",
-     "size": 104613539
-    },
-    {
-     "path": "!Rotr_Terrain.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_Terrain.gib",
-     "size": 3933837
-    },
-    {
-     "path": "!Rotr_Textures.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_Textures.gib",
-     "size": 214235799
-    },
-    {
-     "path": "!Rotr_Voice.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_Voice.gib",
-     "size": 373294491
-    },
-    {
-     "path": "!Rotr_W3D.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_W3D.gib",
-     "size": 166046518
-    },
-    {
-     "path": "!Rotr_Window.gib",
-     "url": "https://gen.insave.ovh/rotr/rotr-individual-files/%21Rotr_Window.gib",
-     "size": 7752330
-    }
-   ],
-   "zipUrl": "",
-   "zipSize": 0,
-   "blocked": "",
-   "size": 1529246857,
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ROTR.zip",
+   "archiveSize": 1059847500,
    "addons": [
     {
      "id": "rotr-hanpatch",
-     "name": "Hanpatch",
-     "version": "33.1",
-     "description": "Balance and bug-fix patch for Rise of the Reds. Most online players use it.",
-     "folder": "Hanpatch",
-     "files": [
-      {
-       "path": "!!!!!!!!!!Hanpatch_v331_Cameo.big",
-       "url": "https://gen.insave.ovh/rotr/hanpatch-individual-files/%21%21%21%21%21%21%21%21%21%21Hanpatch_v331_Cameo.big",
-       "size": 3146100
-      },
-      {
-       "path": "!!!!!!!!!Hanpatch_v331_Core.big",
-       "url": "https://gen.insave.ovh/rotr/hanpatch-individual-files/%21%21%21%21%21%21%21%21%21Hanpatch_v331_Core.big",
-       "size": 336029342
-      },
-      {
-       "path": "!!!!!!!!!Hanpatch_v331_Lang.big",
-       "url": "https://gen.insave.ovh/rotr/hanpatch-individual-files/%21%21%21%21%21%21%21%21%21Hanpatch_v331_Lang.big",
-       "size": 838517
-      },
-      {
-       "path": "!!!Rotr_Intrnl_Eng.gib",
-       "url": "https://gen.insave.ovh/rotr/hanpatch-individual-files/%21%21%21Rotr_Intrnl_Eng.gib",
-       "size": 24
-      },
-      {
-       "path": "!!!Rotr_Intrnl_INI.gib",
-       "url": "https://gen.insave.ovh/rotr/hanpatch-individual-files/%21%21%21Rotr_Intrnl_INI.gib",
-       "size": 24
-      }
-     ],
-     "zipUrl": "",
-     "zipSize": 0,
-     "blocked": "",
-     "size": 340014007
+     "name": "Rise of the Reds Hanpatch",
+     "version": "Latest",
+     "badge": "Add-on",
+     "description": "Fixes and updates for Rise of the Reds. Needs Rise of the Reds.",
+     "descriptionAr": "إصلاحات وتحديثات لرايز أوف ذا ريدز. يحتاج المود الأساسي.",
+     "folder": "Rise of the Reds Hanpatch",
+     "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Rotr.hanpatch.zip",
+     "archiveSize": 151228169
+    },
+    {
+     "id": "rotr-campaigns",
+     "name": "Rise of the Reds Campaigns",
+     "version": "1.871",
+     "badge": "Add-on",
+     "description": "Generals and Zero Hour missions with Rise of the Reds armies. Needs Rise of the Reds and Hanpatch.",
+     "descriptionAr": "مهمات جنرالز وزيرو آور بجيوش رايز أوف ذا ريدز. يحتاج المود الأساسي وهان باتش.",
+     "folder": "Rise of the Reds Campaigns",
+     "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ROTR.missions.zip",
+     "archiveSize": 71179197,
+     "requiresId": "rotr-hanpatch"
     },
     {
      "id": "rotr-navy",
-     "name": "RotR Navy",
+     "name": "Rise of the Reds Navy",
      "version": "2.0.3",
-     "description": "Naval units for Rise of the Reds.",
-     "folder": "RotR Navy",
-     "files": [],
-     "zipUrl": "https://drive.usercontent.google.com/download?id=1-GGkiG9lrnZ4ykTT0u4C3t-KTGqC9_l4&export=download&confirm=t",
-     "zipSize": 30339713,
-     "blocked": "",
-     "size": 30339713
+     "badge": "Add-on",
+     "description": "Navy units and naval yards. Needs Rise of the Reds.",
+     "descriptionAr": "وحدات بحرية وأحواض سفن. يحتاج رايز أوف ذا ريدز.",
+     "folder": "Rise of the Reds Navy",
+     "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ROTR.Navy.zip",
+     "archiveSize": 32149373
     }
    ]
   },
   {
-   "id": "contra",
-   "name": "Contra",
-   "version": "10.0.2 Beta 2 Patch 1",
-   "description": "Every general rebuilt with new units, powers and defenses. Very large download.",
-   "folder": "Contra",
-   "files": [
-    {
-     "path": "!!ContraXBeta2_Patch1.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21%21ContraXBeta2_Patch1.big",
-     "size": 48794405
-    },
-    {
-     "path": "!ContraXBeta2_AI.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_AI.big",
-     "size": 4516080
-    },
-    {
-     "path": "!ContraXBeta2_Audio.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_Audio.big",
-     "size": 576698641
-    },
-    {
-     "path": "!ContraXBeta2_GameData.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_GameData.big",
-     "size": 20914
-    },
-    {
-     "path": "!ContraXBeta2_HotkeysOriginal_English.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_HotkeysOriginal_English.big",
-     "size": 450024
-    },
-    {
-     "path": "!ContraXBeta2_INI.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_INI.big",
-     "size": 34974334
-    },
-    {
-     "path": "!ContraXBeta2_Maps.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_Maps.big",
-     "size": 108665890
-    },
-    {
-     "path": "!ContraXBeta2_Terrain.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_Terrain.big",
-     "size": 44951182
-    },
-    {
-     "path": "!ContraXBeta2_Textures.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_Textures.big",
-     "size": 711569946
-    },
-    {
-     "path": "!ContraXBeta2_UnitVoicesEnglish.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_UnitVoicesEnglish.big",
-     "size": 382000431
-    },
-    {
-     "path": "!ContraXBeta2_W3D.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_W3D.big",
-     "size": 289800192
-    },
-    {
-     "path": "!ContraXBeta2_Window.big",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/%21ContraXBeta2_Window.big",
-     "size": 8555375
-    },
-    {
-     "path": "GenArial.ttf",
-     "url": "https://gen.insave.ovh/contra/contra-individual-files/GenArial.ttf",
-     "size": 301316
-    }
-   ],
-   "zipUrl": "",
-   "zipSize": 0,
-   "blocked": "",
-   "size": 2211298730,
-   "addons": [
-    {
-     "id": "contra-cameos",
-     "name": "Contra HD Cameos",
-     "version": "10.0.2",
-     "description": "High quality unit icons for Contra.",
-     "folder": "Contra HD Cameos",
-     "files": [],
-     "zipUrl": "",
-     "zipSize": 0,
-     "blocked": "Only available as a .rar file, which the app cannot open yet.",
-     "size": 0
-    },
-    {
-     "id": "contra-cbp",
-     "name": "Contra Control Bar Pro",
-     "version": "10.0.2",
-     "description": "Wide control bar for Contra.",
-     "folder": "Contra Control Bar Pro",
-     "files": [],
-     "zipUrl": "",
-     "zipSize": 0,
-     "blocked": "Only available as a .rar file, which the app cannot open yet.",
-     "size": 0
-    }
-   ]
-  },
-  {
-   "id": "raptor",
-   "name": "Project Raptor",
-   "version": "V10 Alpha 0.3",
-   "description": "New factions and huge armies.",
-   "folder": "Project Raptor",
-   "files": [],
-   "zipUrl": "",
-   "zipSize": 0,
-   "blocked": "Download source blocks direct fetching. Install from a zip file for now.",
-   "size": 0,
-   "addons": []
-  },
-  {
-   "id": "reborn",
-   "name": "Zero Hour Reborn",
-   "version": "V7 Alpha v0.3",
-   "description": "Rebalanced Zero Hour with new units and challenge maps by No Life Studios.",
-   "folder": "Zero Hour Reborn",
-   "files": [
-    {
-     "path": "!!!AdrianeStatues.gib",
-     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21%21%21AdrianeStatues.gib",
-     "size": 32998
-    },
-    {
-     "path": "!RebornArt.gib",
-     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornArt.gib",
-     "size": 350725506
-    },
-    {
-     "path": "!RebornAudio.gib",
-     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornAudio.gib",
-     "size": 111811837
-    },
-    {
-     "path": "!RebornINI.gib",
-     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornINI.gib",
-     "size": 28902207
-    },
-    {
-     "path": "!RebornMaps.gib",
-     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornMaps.gib",
-     "size": 6357935
-    },
-    {
-     "path": "!RebornScripts.gib",
-     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornScripts.gib",
-     "size": 2362620
-    },
-    {
-     "path": "!RebornWindow.gib",
-     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornWindow.gib",
-     "size": 918729
-    },
-    {
-     "path": "Data/Movies/NLS_Intro_2018.bik",
-     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/Data/Movies/NLS_Intro_2018.bik",
-     "size": 541056
-    }
-   ],
-   "zipUrl": "",
-   "zipSize": 0,
-   "blocked": "",
-   "size": 501652888,
-   "addons": []
+   "id": "contra-x",
+   "name": "Contra X",
+   "version": "Beta 2 Patch 1",
+   "badge": "Total conversion",
+   "description": "Super units, boss generals and crazy weapons. HD Cameos included.",
+   "descriptionAr": "وحدات خارقة وجنرالات أقوياء وأسلحة مجنونة. صور HD مدمجة.",
+   "folder": "Contra X",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Contra.x.beta.2.zip",
+   "archiveSize": 1367546242
   }
  ]
 }
