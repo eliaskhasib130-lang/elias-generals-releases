@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "mods": [
   {
    "id": "shockwave",
@@ -93,6 +93,2462 @@
    "folder": "Contra X",
    "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Contra.x.beta.2.zip",
    "archiveSize": 1367546242
+  },
+  {
+   "id": "nproject",
+   "name": "NProject Mod",
+   "version": "2.11",
+   "badge": "Total conversion",
+   "description": "Fixes, balance, better AI and new features for Zero Hour.",
+   "descriptionAr": "إصلاحات وتوازن وذكاء اصطناعي أفضل ومزايا جديدة لزيرو آور.",
+   "folder": "NProject Mod",
+   "archiveUrl": "https://gen.insave.ovh/nproject/mod/n5p29-nprojectbeta-v211.zip",
+   "archiveSize": 279568984
+  },
+  {
+   "id": "end-of-days",
+   "name": "The End of Days",
+   "version": "0.98.6 Patch 11",
+   "badge": "Total conversion",
+   "description": "Russia faction, modern units and hard AI.",
+   "descriptionAr": "فصيل روسيا ووحدات حديثة وذكاء اصطناعي صعب.",
+   "folder": "The End of Days",
+   "size": 1111336651,
+   "files": [
+    {
+     "path": "!TEOD_English.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_English.big",
+     "size": 42518997
+    },
+    {
+     "path": "!TEOD_INI.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_INI.big",
+     "size": 21435839
+    },
+    {
+     "path": "!TEOD_Maps.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_Maps.big",
+     "size": 104141965
+    },
+    {
+     "path": "!TEOD_Music.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_Music.big",
+     "size": 14410626
+    },
+    {
+     "path": "!TEOD_Sounds.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_Sounds.big",
+     "size": 70532033
+    },
+    {
+     "path": "!TEOD_Speech.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_Speech.big",
+     "size": 23622085
+    },
+    {
+     "path": "!TEOD_Terrain.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_Terrain.big",
+     "size": 47261274
+    },
+    {
+     "path": "!TEOD_Textures.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_Textures.big",
+     "size": 297597754
+    },
+    {
+     "path": "!TEOD_Voices.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_Voices.big",
+     "size": 372833136
+    },
+    {
+     "path": "!TEOD_W3D.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_W3D.big",
+     "size": 97619884
+    },
+    {
+     "path": "!TEOD_Window.big",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/%21TEOD_Window.big",
+     "size": 8583492
+    },
+    {
+     "path": "Data/English/Movies/Comp_AirGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_AirGen_000.bik",
+     "size": 370588
+    },
+    {
+     "path": "Data/English/Movies/Comp_AirGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_AirGen_inv_000.bik",
+     "size": 369064
+    },
+    {
+     "path": "Data/English/Movies/Comp_DemolGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_DemolGen_000.bik",
+     "size": 363396
+    },
+    {
+     "path": "Data/English/Movies/Comp_DemolGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_DemolGen_inv_000.bik",
+     "size": 367268
+    },
+    {
+     "path": "Data/English/Movies/Comp_InfantryGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_InfantryGen_000.bik",
+     "size": 367828
+    },
+    {
+     "path": "Data/English/Movies/Comp_InfantryGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_InfantryGen_inv_000.bik",
+     "size": 368124
+    },
+    {
+     "path": "Data/English/Movies/Comp_LaserGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_LaserGen_000.bik",
+     "size": 367616
+    },
+    {
+     "path": "Data/English/Movies/Comp_LaserGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_LaserGen_inv_000.bik",
+     "size": 369004
+    },
+    {
+     "path": "Data/English/Movies/Comp_NukeGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_NukeGen_000.bik",
+     "size": 369228
+    },
+    {
+     "path": "Data/English/Movies/Comp_NukeGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_NukeGen_inv_000.bik",
+     "size": 370368
+    },
+    {
+     "path": "Data/English/Movies/Comp_StealthGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_StealthGen_000.bik",
+     "size": 367052
+    },
+    {
+     "path": "Data/English/Movies/Comp_StealthGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_StealthGen_inv_000.bik",
+     "size": 367540
+    },
+    {
+     "path": "Data/English/Movies/Comp_SuperGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_SuperGen_000.bik",
+     "size": 370568
+    },
+    {
+     "path": "Data/English/Movies/Comp_SuperGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_SuperGen_inv_000.bik",
+     "size": 367300
+    },
+    {
+     "path": "Data/English/Movies/Comp_TankGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_TankGen_000.bik",
+     "size": 370004
+    },
+    {
+     "path": "Data/English/Movies/Comp_TankGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_TankGen_inv_000.bik",
+     "size": 366944
+    },
+    {
+     "path": "Data/English/Movies/Comp_ThraxGen_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_ThraxGen_000.bik",
+     "size": 367760
+    },
+    {
+     "path": "Data/English/Movies/Comp_ThraxGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/Comp_ThraxGen_inv_000.bik",
+     "size": 371776
+    },
+    {
+     "path": "Data/English/Movies/hafL.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/hafL.bik",
+     "size": 367276
+    },
+    {
+     "path": "Data/English/Movies/hafR.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/hafR.bik",
+     "size": 368836
+    },
+    {
+     "path": "Data/English/Movies/ruafL.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/ruafL.bik",
+     "size": 367956
+    },
+    {
+     "path": "Data/English/Movies/ruafR.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/ruafR.bik",
+     "size": 368076
+    },
+    {
+     "path": "Data/English/Movies/smfL.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/smfL.bik",
+     "size": 367752
+    },
+    {
+     "path": "Data/English/Movies/smfR.bik",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/Movies/smfR.bik",
+     "size": 368500
+    },
+    {
+     "path": "Data/English/generals.csf",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/English/generals.csf",
+     "size": 842524
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/Scripts/MultiplayerScripts.scb",
+     "size": 14358
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/Scripts/Scripts.ini",
+     "size": 71029
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/Scripts/SkirmishScripts.scb",
+     "size": 1011831
+    }
+   ]
+  },
+  {
+   "id": "operation-firestorm",
+   "name": "Operation: Firestorm",
+   "version": "Alpha 0.3.18.1",
+   "badge": "Total conversion",
+   "description": "New generals roster and overhauled factions.",
+   "descriptionAr": "قائمة جنرالات جديدة وفصائل مطورة.",
+   "folder": "Operation Firestorm",
+   "size": 1168800350,
+   "files": [
+    {
+     "path": "!!OFS_ALPHA_Window_16_9.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/%21%21OFS_ALPHA_Window_16_9.big",
+     "size": 8514626
+    },
+    {
+     "path": "!OFS_ALPHA_Maps.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/%21OFS_ALPHA_Maps.big",
+     "size": 18983678
+    },
+    {
+     "path": "!OFS_ALPHA_art.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/%21OFS_ALPHA_art.big",
+     "size": 499376584
+    },
+    {
+     "path": "!OFS_ALPHA_ini.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/%21OFS_ALPHA_ini.big",
+     "size": 29728211
+    },
+    {
+     "path": "!OFS_ALPHA_lang_EN.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/%21OFS_ALPHA_lang_EN.big",
+     "size": 101393086
+    },
+    {
+     "path": "!OFS_ALPHA_media.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/%21OFS_ALPHA_media.big",
+     "size": 418234873
+    },
+    {
+     "path": "0BengsZHShrubberyFix.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/0BengsZHShrubberyFix.big",
+     "size": 291857
+    },
+    {
+     "path": "ControlBarHDBaseZH.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/ControlBarHDBaseZH.big",
+     "size": 29361276
+    },
+    {
+     "path": "ControlBarHDEnglishZH.big",
+     "url": "https://gen.insave.ovh/operationfirestorm/ofs-individual-files/ControlBarHDEnglishZH.big",
+     "size": 62916159
+    }
+   ]
+  },
+  {
+   "id": "cold-war-crisis",
+   "name": "Cold War Crisis",
+   "version": "1.5",
+   "badge": "Total conversion",
+   "description": "USA vs USSR in the 1980s, realistic units.",
+   "descriptionAr": "أمريكا ضد الاتحاد السوفيتي في الثمانينات، وحدات واقعية.",
+   "folder": "Cold War Crisis",
+   "archiveUrl": "https://gen.insave.ovh/coldwarcrisis/469_CWC_genlauncher.zip",
+   "archiveSize": 551417137
+  },
+  {
+   "id": "zero-hour-reborn",
+   "name": "Zero Hour Reborn",
+   "version": "V7 Alpha v0.3",
+   "badge": "Total conversion",
+   "description": "Classic famous mod with new units and generals.",
+   "descriptionAr": "مود مشهور قديم بوحدات وجنرالات جديدة.",
+   "folder": "Zero Hour Reborn",
+   "size": 501652888,
+   "files": [
+    {
+     "path": "!!!AdrianeStatues.gib",
+     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21%21%21AdrianeStatues.gib",
+     "size": 32998
+    },
+    {
+     "path": "!RebornArt.gib",
+     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornArt.gib",
+     "size": 350725506
+    },
+    {
+     "path": "!RebornAudio.gib",
+     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornAudio.gib",
+     "size": 111811837
+    },
+    {
+     "path": "!RebornINI.gib",
+     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornINI.gib",
+     "size": 28902207
+    },
+    {
+     "path": "!RebornMaps.gib",
+     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornMaps.gib",
+     "size": 6357935
+    },
+    {
+     "path": "!RebornScripts.gib",
+     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornScripts.gib",
+     "size": 2362620
+    },
+    {
+     "path": "!RebornWindow.gib",
+     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/%21RebornWindow.gib",
+     "size": 918729
+    },
+    {
+     "path": "Data/Movies/NLS_Intro_2018.bik",
+     "url": "https://gen.insave.ovh/zhreborn/reborn-individual-files/Data/Movies/NLS_Intro_2018.bik",
+     "size": 541056
+    }
+   ]
+  },
+  {
+   "id": "cnc-untitled",
+   "name": "C&C Untitled",
+   "version": "V3.85 Standalone",
+   "badge": "Total conversion",
+   "description": "Beautiful models, new units and effects.",
+   "descriptionAr": "موديلات جميلة ووحدات وتأثيرات جديدة.",
+   "folder": "C&C Untitled",
+   "size": 1364819149,
+   "files": [
+    {
+     "path": "!CCUINI.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUINI.gib",
+     "size": 17118226
+    },
+    {
+     "path": "!CCULangPack.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCULangPack.gib",
+     "size": 8586635
+    },
+    {
+     "path": "!CCUMPMaps.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUMPMaps.gib",
+     "size": 44339946
+    },
+    {
+     "path": "!CCUMusic.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUMusic.gib",
+     "size": 34644804
+    },
+    {
+     "path": "!CCUPatchA.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUPatchA.gib",
+     "size": 28855685
+    },
+    {
+     "path": "!CCUPatchB.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUPatchB.gib",
+     "size": 43
+    },
+    {
+     "path": "!CCUPatchC.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUPatchC.gib",
+     "size": 42048007
+    },
+    {
+     "path": "!CCUPatchD.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUPatchD.gib",
+     "size": 43
+    },
+    {
+     "path": "!CCUShaders.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUShaders.gib",
+     "size": 2093
+    },
+    {
+     "path": "!CCUSoundsA.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUSoundsA.gib",
+     "size": 52935250
+    },
+    {
+     "path": "!CCUSoundsB.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUSoundsB.gib",
+     "size": 159607677
+    },
+    {
+     "path": "!CCUSoundsC.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUSoundsC.gib",
+     "size": 107411116
+    },
+    {
+     "path": "!CCUTerrain.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUTerrain.gib",
+     "size": 30717551
+    },
+    {
+     "path": "!CCUTexturesA.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUTexturesA.gib",
+     "size": 195691290
+    },
+    {
+     "path": "!CCUTexturesB.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUTexturesB.gib",
+     "size": 67287902
+    },
+    {
+     "path": "!CCUTexturesD.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUTexturesD.gib",
+     "size": 257722651
+    },
+    {
+     "path": "!CCUTexturesE.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUTexturesE.gib",
+     "size": 37353038
+    },
+    {
+     "path": "!CCUTexturesF.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUTexturesF.gib",
+     "size": 2012913
+    },
+    {
+     "path": "!CCUW3D.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUW3D.gib",
+     "size": 264391254
+    },
+    {
+     "path": "!CCUWaterPlane.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUWaterPlane.gib",
+     "size": 2107288
+    },
+    {
+     "path": "!CCUWindow.gib",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/%21CCUWindow.gib",
+     "size": 7600812
+    },
+    {
+     "path": "Ariag.ttf",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Ariag.ttf",
+     "size": 367112
+    },
+    {
+     "path": "Data/Cursors/SCCAttMov.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCAttMov.ani",
+     "size": 5644
+    },
+    {
+     "path": "Data/Cursors/SCCAttMov_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCAttMov_S.ani",
+     "size": 1670
+    },
+    {
+     "path": "Data/Cursors/SCCAttack_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCAttack_S.ani",
+     "size": 1666
+    },
+    {
+     "path": "Data/Cursors/SCCCashHack.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCCashHack.ani",
+     "size": 7896
+    },
+    {
+     "path": "Data/Cursors/SCCEnter.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCEnter.ani",
+     "size": 2440
+    },
+    {
+     "path": "Data/Cursors/SCCEnter_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCEnter_S.ani",
+     "size": 2446
+    },
+    {
+     "path": "Data/Cursors/SCCExit.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCExit.ani",
+     "size": 2436
+    },
+    {
+     "path": "Data/Cursors/SCCFriendly.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCFriendly.ani",
+     "size": 6344
+    },
+    {
+     "path": "Data/Cursors/SCCFriendly_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCFriendly_S.ani",
+     "size": 6358
+    },
+    {
+     "path": "Data/Cursors/SCCGuard.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCGuard.ani",
+     "size": 1616
+    },
+    {
+     "path": "Data/Cursors/SCCHeal.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCHeal.ani",
+     "size": 2478
+    },
+    {
+     "path": "Data/Cursors/SCCHostile.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCHostile.ani",
+     "size": 3270
+    },
+    {
+     "path": "Data/Cursors/SCCHostile2.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCHostile2.ani",
+     "size": 8634
+    },
+    {
+     "path": "Data/Cursors/SCCHostile3.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCHostile3.ani",
+     "size": 25792
+    },
+    {
+     "path": "Data/Cursors/SCCHostile_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCHostile_S.ani",
+     "size": 1674
+    },
+    {
+     "path": "Data/Cursors/SCCKnifeAttack.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCKnifeAttack.ani",
+     "size": 3966
+    },
+    {
+     "path": "Data/Cursors/SCCMove_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCMove_S.ani",
+     "size": 1664
+    },
+    {
+     "path": "Data/Cursors/SCCNoAction.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCNoAction.ani",
+     "size": 886
+    },
+    {
+     "path": "Data/Cursors/SCCNoAction_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCNoAction_S.ani",
+     "size": 892
+    },
+    {
+     "path": "Data/Cursors/SCCNoBomb.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCNoBomb.ani",
+     "size": 886
+    },
+    {
+     "path": "Data/Cursors/SCCNoEntry.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCNoEntry.ani",
+     "size": 1676
+    },
+    {
+     "path": "Data/Cursors/SCCNoEntry_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCNoEntry_S.ani",
+     "size": 1682
+    },
+    {
+     "path": "Data/Cursors/SCCNoKnife.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCNoKnife.ani",
+     "size": 886
+    },
+    {
+     "path": "Data/Cursors/SCCOutrange.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCOutrange.ani",
+     "size": 16460
+    },
+    {
+     "path": "Data/Cursors/SCCPlace.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCPlace.ani",
+     "size": 1680
+    },
+    {
+     "path": "Data/Cursors/SCCPlaceBeacon.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCPlaceBeacon.ani",
+     "size": 7078
+    },
+    {
+     "path": "Data/Cursors/SCCRallyPnt.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCRallyPnt.ani",
+     "size": 4064
+    },
+    {
+     "path": "Data/Cursors/SCCRallyPnt_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCRallyPnt_S.ani",
+     "size": 1668
+    },
+    {
+     "path": "Data/Cursors/SCCRemoteChg.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCRemoteChg.ani",
+     "size": 9412
+    },
+    {
+     "path": "Data/Cursors/SCCRepair.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCRepair.ani",
+     "size": 5640
+    },
+    {
+     "path": "Data/Cursors/SCCResumeC.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCResumeC.ani",
+     "size": 17970
+    },
+    {
+     "path": "Data/Cursors/SCCSDIUplink.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCSDIUplink.ani",
+     "size": 16460
+    },
+    {
+     "path": "Data/Cursors/SCCScroll4.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCScroll4.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/SCCScroll5.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCScroll5.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/SCCScroll6.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCScroll6.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/SCCScroll7.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCScroll7.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/SCCSelect.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCSelect.ani",
+     "size": 6388
+    },
+    {
+     "path": "Data/Cursors/SCCSell.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCSell.ani",
+     "size": 1672
+    },
+    {
+     "path": "Data/Cursors/SCCSniper.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCSniper.ani",
+     "size": 15636
+    },
+    {
+     "path": "Data/Cursors/SCCSpyDrone.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCSpyDrone.ani",
+     "size": 1632
+    },
+    {
+     "path": "Data/Cursors/SCCStop.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCStop.ani",
+     "size": 882
+    },
+    {
+     "path": "Data/Cursors/SCCTNTAttack.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCTNTAttack.ani",
+     "size": 4744
+    },
+    {
+     "path": "Data/Cursors/SCCTimedChg.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCTimedChg.ani",
+     "size": 8634
+    },
+    {
+     "path": "Data/Cursors/SCCWaypoint.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCWaypoint.ani",
+     "size": 1676
+    },
+    {
+     "path": "Data/Cursors/SCCWaypoint_S.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/SCCWaypoint_S.ani",
+     "size": 1682
+    },
+    {
+     "path": "Data/Cursors/sccattack.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/sccattack.ani",
+     "size": 6398
+    },
+    {
+     "path": "Data/Cursors/sccmove.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/sccmove.ani",
+     "size": 5638
+    },
+    {
+     "path": "Data/Cursors/sccpointer.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/sccpointer.ani",
+     "size": 884
+    },
+    {
+     "path": "Data/Cursors/sccscroll0.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/sccscroll0.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/sccscroll1.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/sccscroll1.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/sccscroll2.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/sccscroll2.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/sccscroll3.ani",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Cursors/sccscroll3.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Debug/AIBlockTile.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Debug/AIBlockTile.W3D",
+     "size": 1118
+    },
+    {
+     "path": "Data/Debug/AICliffTile.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Debug/AICliffTile.W3D",
+     "size": 1118
+    },
+    {
+     "path": "Data/Debug/AIMarkTile.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Debug/AIMarkTile.W3D",
+     "size": 1118
+    },
+    {
+     "path": "Data/Debug/AIPathTile.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Debug/AIPathTile.W3D",
+     "size": 1118
+    },
+    {
+     "path": "Data/Debug/AISearchCTile.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Debug/AISearchCTile.W3D",
+     "size": 1118
+    },
+    {
+     "path": "Data/Debug/AISearchOTile.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Debug/AISearchOTile.W3D",
+     "size": 1118
+    },
+    {
+     "path": "Data/Debug/AIWaterTile.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Debug/AIWaterTile.W3D",
+     "size": 1118
+    },
+    {
+     "path": "Data/Editor/Molds/Bowl.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/Bowl.W3D",
+     "size": 30346
+    },
+    {
+     "path": "Data/Editor/Molds/CurvedRamp.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/CurvedRamp.W3D",
+     "size": 20006
+    },
+    {
+     "path": "Data/Editor/Molds/DAZZLE.INI",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/DAZZLE.INI",
+     "size": 1643
+    },
+    {
+     "path": "Data/Editor/Molds/Hemisphere.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/Hemisphere.W3D",
+     "size": 32774
+    },
+    {
+     "path": "Data/Editor/Molds/OctagonHill.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/OctagonHill.W3D",
+     "size": 2630
+    },
+    {
+     "path": "Data/Editor/Molds/OctagonHillLow.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/OctagonHillLow.W3D",
+     "size": 2122
+    },
+    {
+     "path": "Data/Editor/Molds/Ramp.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/Ramp.W3D",
+     "size": 20006
+    },
+    {
+     "path": "Data/Editor/Molds/RampWithPost.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/RampWithPost.W3D",
+     "size": 26278
+    },
+    {
+     "path": "Data/Editor/Molds/Volcano.W3D",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/Volcano.W3D",
+     "size": 11542
+    },
+    {
+     "path": "Data/Editor/Molds/metals.INI",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Editor/Molds/metals.INI",
+     "size": 768
+    },
+    {
+     "path": "Data/Generals.str",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Generals.str",
+     "size": 665282
+    },
+    {
+     "path": "Data/Movies/NLS_Intro_2018.bik",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Movies/NLS_Intro_2018.bik",
+     "size": 541056
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Scripts/MultiplayerScripts.scb",
+     "size": 11728
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Scripts/Scripts.ini",
+     "size": 70866
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Data/Scripts/SkirmishScripts.scb",
+     "size": 2292370
+    },
+    {
+     "path": "Dazzle.INI",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/Dazzle.INI",
+     "size": 1548
+    },
+    {
+     "path": "PLCC____.TTF",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/PLCC____.TTF",
+     "size": 42084
+    },
+    {
+     "path": "metals.INI",
+     "url": "https://gen.insave.ovh/untitled/ccu-individual-files/metals.INI",
+     "size": 634
+    }
+   ]
+  },
+  {
+   "id": "zero-hour-enhanced",
+   "name": "Zero Hour Enhanced",
+   "version": "1.0.0a GenLauncher Fix 1",
+   "badge": "Total conversion",
+   "description": "Better graphics, textures, sounds and balance.",
+   "descriptionAr": "رسوميات وخامات وأصوات وتوازن أفضل.",
+   "folder": "Zero Hour Enhanced",
+   "size": 1883839325,
+   "files": [
+    {
+     "path": "!ZHE8Audio_98.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8Audio_98.big",
+     "size": 241934572
+    },
+    {
+     "path": "!ZHE8Audio_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8Audio_99.big",
+     "size": 196763764
+    },
+    {
+     "path": "!ZHE8CameoSD_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8CameoSD_99.big",
+     "size": 22022073
+    },
+    {
+     "path": "!ZHE8INI_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8INI_99.big",
+     "size": 16195855
+    },
+    {
+     "path": "!ZHE8IUI_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8IUI_99.big",
+     "size": 74768
+    },
+    {
+     "path": "!ZHE8Language_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8Language_99.big",
+     "size": 670319
+    },
+    {
+     "path": "!ZHE8Maps_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8Maps_99.big",
+     "size": 29437243
+    },
+    {
+     "path": "!ZHE8Music_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8Music_99.big",
+     "size": 351459064
+    },
+    {
+     "path": "!ZHE8Terrain_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8Terrain_99.big",
+     "size": 67456056
+    },
+    {
+     "path": "!ZHE8UI_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8UI_99.big",
+     "size": 165150149
+    },
+    {
+     "path": "!ZHE8VM_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8VM_99.big",
+     "size": 415653
+    },
+    {
+     "path": "!ZHE8W3D_88.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_88.big",
+     "size": 13922999
+    },
+    {
+     "path": "!ZHE8W3D_89.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_89.big",
+     "size": 16693
+    },
+    {
+     "path": "!ZHE8W3D_90.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_90.big",
+     "size": 70257
+    },
+    {
+     "path": "!ZHE8W3D_91.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_91.big",
+     "size": 3628232
+    },
+    {
+     "path": "!ZHE8W3D_92.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_92.big",
+     "size": 9253371
+    },
+    {
+     "path": "!ZHE8W3D_93.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_93.big",
+     "size": 12817781
+    },
+    {
+     "path": "!ZHE8W3D_94.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_94.big",
+     "size": 1046816
+    },
+    {
+     "path": "!ZHE8W3D_95.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_95.big",
+     "size": 105377829
+    },
+    {
+     "path": "!ZHE8W3D_96.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_96.big",
+     "size": 77973811
+    },
+    {
+     "path": "!ZHE8W3D_97.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_97.big",
+     "size": 40160156
+    },
+    {
+     "path": "!ZHE8W3D_98.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_98.big",
+     "size": 88048454
+    },
+    {
+     "path": "!ZHE8W3D_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8W3D_99.big",
+     "size": 92980962
+    },
+    {
+     "path": "!ZHE8WTR_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8WTR_99.big",
+     "size": 8480931
+    },
+    {
+     "path": "!ZHE8Windows_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE8Windows_99.big",
+     "size": 8571741
+    },
+    {
+     "path": "!ZHE9Textures_89.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_89.big",
+     "size": 55394900
+    },
+    {
+     "path": "!ZHE9Textures_90.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_90.big",
+     "size": 176298
+    },
+    {
+     "path": "!ZHE9Textures_91.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_91.big",
+     "size": 11498746
+    },
+    {
+     "path": "!ZHE9Textures_92.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_92.big",
+     "size": 12238084
+    },
+    {
+     "path": "!ZHE9Textures_93.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_93.big",
+     "size": 32110430
+    },
+    {
+     "path": "!ZHE9Textures_94.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_94.big",
+     "size": 41761573
+    },
+    {
+     "path": "!ZHE9Textures_95.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_95.big",
+     "size": 39886806
+    },
+    {
+     "path": "!ZHE9Textures_96.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_96.big",
+     "size": 49243421
+    },
+    {
+     "path": "!ZHE9Textures_97.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_97.big",
+     "size": 36342925
+    },
+    {
+     "path": "!ZHE9Textures_98.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_98.big",
+     "size": 43434303
+    },
+    {
+     "path": "!ZHE9Textures_99.big",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/%21ZHE9Textures_99.big",
+     "size": 919631
+    },
+    {
+     "path": "Data/Editor/Molds/Bowl.W3D",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Editor/Molds/Bowl.W3D",
+     "size": 30346
+    },
+    {
+     "path": "Data/Editor/Molds/Crater.W3D",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Editor/Molds/Crater.W3D",
+     "size": 55782
+    },
+    {
+     "path": "Data/Editor/Molds/CurvedRamp.W3D",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Editor/Molds/CurvedRamp.W3D",
+     "size": 20006
+    },
+    {
+     "path": "Data/Editor/Molds/Hemisphere.W3D",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Editor/Molds/Hemisphere.W3D",
+     "size": 32774
+    },
+    {
+     "path": "Data/Editor/Molds/Ramp.W3D",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Editor/Molds/Ramp.W3D",
+     "size": 20006
+    },
+    {
+     "path": "Data/English/HeaderTemplate.ini",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/English/HeaderTemplate.ini",
+     "size": 2643
+    },
+    {
+     "path": "Data/English/Language.ini",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/English/Language.ini",
+     "size": 2035
+    },
+    {
+     "path": "Data/Movies/Intro.bik",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Movies/Intro.bik",
+     "size": 6339788
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Scripts/MultiplayerScripts.scb",
+     "size": 8659
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Scripts/Scripts.ini",
+     "size": 71029
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/enhancedmod/enhancedfolder/Data/Scripts/SkirmishScripts.scb",
+     "size": 319591
+    }
+   ]
+  },
+  {
+   "id": "condition-zero",
+   "name": "Condition Zero",
+   "version": "0.915.1",
+   "badge": "Total conversion",
+   "description": "New models, units, maps and AI.",
+   "descriptionAr": "موديلات ووحدات وخرائط وذكاء اصطناعي جديد.",
+   "folder": "Condition Zero",
+   "size": 1395409956,
+   "files": [
+    {
+     "path": "!!ACZPatch0915Redux.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21%21ACZPatch0915Redux.big",
+     "size": 24939517
+    },
+    {
+     "path": "!CZAudio.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZAudio.big",
+     "size": 293399476
+    },
+    {
+     "path": "!CZEnglish.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZEnglish.big",
+     "size": 300195090
+    },
+    {
+     "path": "!CZINI.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZINI.big",
+     "size": 22147249
+    },
+    {
+     "path": "!CZMaps.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZMaps.big",
+     "size": 35955257
+    },
+    {
+     "path": "!CZTerrain.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZTerrain.big",
+     "size": 67828809
+    },
+    {
+     "path": "!CZTextures1.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZTextures1.big",
+     "size": 294739105
+    },
+    {
+     "path": "!CZTextures2.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZTextures2.big",
+     "size": 236835716
+    },
+    {
+     "path": "!CZW3D.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZW3D.big",
+     "size": 109491092
+    },
+    {
+     "path": "!CZWindow.big",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/%21CZWindow.big",
+     "size": 9289918
+    },
+    {
+     "path": "Condition Zero - LOG.txt",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Condition%20Zero%20-%20LOG.txt",
+     "size": 9735
+    },
+    {
+     "path": "Data/Cursors/SCCAttMov.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCAttMov.ani",
+     "size": 68972
+    },
+    {
+     "path": "Data/Cursors/SCCAttMov_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCAttMov_S.ani",
+     "size": 1670
+    },
+    {
+     "path": "Data/Cursors/SCCAttack_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCAttack_S.ani",
+     "size": 1666
+    },
+    {
+     "path": "Data/Cursors/SCCCashHack.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCCashHack.ani",
+     "size": 7896
+    },
+    {
+     "path": "Data/Cursors/SCCEnter.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCEnter.ani",
+     "size": 2440
+    },
+    {
+     "path": "Data/Cursors/SCCEnter_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCEnter_S.ani",
+     "size": 2446
+    },
+    {
+     "path": "Data/Cursors/SCCExit.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCExit.ani",
+     "size": 2436
+    },
+    {
+     "path": "Data/Cursors/SCCFriendly.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCFriendly.ani",
+     "size": 6344
+    },
+    {
+     "path": "Data/Cursors/SCCFriendly_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCFriendly_S.ani",
+     "size": 6358
+    },
+    {
+     "path": "Data/Cursors/SCCGuard.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCGuard.ani",
+     "size": 1616
+    },
+    {
+     "path": "Data/Cursors/SCCHeal.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCHeal.ani",
+     "size": 2478
+    },
+    {
+     "path": "Data/Cursors/SCCHostile.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCHostile.ani",
+     "size": 3270
+    },
+    {
+     "path": "Data/Cursors/SCCHostile2.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCHostile2.ani",
+     "size": 8634
+    },
+    {
+     "path": "Data/Cursors/SCCHostile3.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCHostile3.ani",
+     "size": 68972
+    },
+    {
+     "path": "Data/Cursors/SCCHostile_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCHostile_S.ani",
+     "size": 1674
+    },
+    {
+     "path": "Data/Cursors/SCCKnifeAttack.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCKnifeAttack.ani",
+     "size": 3966
+    },
+    {
+     "path": "Data/Cursors/SCCMove_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCMove_S.ani",
+     "size": 1664
+    },
+    {
+     "path": "Data/Cursors/SCCNoAction.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCNoAction.ani",
+     "size": 3350
+    },
+    {
+     "path": "Data/Cursors/SCCNoAction_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCNoAction_S.ani",
+     "size": 892
+    },
+    {
+     "path": "Data/Cursors/SCCNoBomb.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCNoBomb.ani",
+     "size": 886
+    },
+    {
+     "path": "Data/Cursors/SCCNoEntry.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCNoEntry.ani",
+     "size": 1676
+    },
+    {
+     "path": "Data/Cursors/SCCNoEntry_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCNoEntry_S.ani",
+     "size": 1682
+    },
+    {
+     "path": "Data/Cursors/SCCNoKnife.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCNoKnife.ani",
+     "size": 886
+    },
+    {
+     "path": "Data/Cursors/SCCOutrange.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCOutrange.ani",
+     "size": 30246
+    },
+    {
+     "path": "Data/Cursors/SCCPlace.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCPlace.ani",
+     "size": 1680
+    },
+    {
+     "path": "Data/Cursors/SCCPlaceBeacon.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCPlaceBeacon.ani",
+     "size": 7078
+    },
+    {
+     "path": "Data/Cursors/SCCRallyPnt.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCRallyPnt.ani",
+     "size": 68972
+    },
+    {
+     "path": "Data/Cursors/SCCRallyPnt_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCRallyPnt_S.ani",
+     "size": 1668
+    },
+    {
+     "path": "Data/Cursors/SCCRemoteChg.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCRemoteChg.ani",
+     "size": 9412
+    },
+    {
+     "path": "Data/Cursors/SCCRepair.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCRepair.ani",
+     "size": 2238
+    },
+    {
+     "path": "Data/Cursors/SCCResumeC.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCResumeC.ani",
+     "size": 17970
+    },
+    {
+     "path": "Data/Cursors/SCCSDIUplink.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCSDIUplink.ani",
+     "size": 16460
+    },
+    {
+     "path": "Data/Cursors/SCCScroll4.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCScroll4.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScroll5.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCScroll5.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScroll6.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCScroll6.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScroll7.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCScroll7.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCSelect.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCSelect.ani",
+     "size": 6388
+    },
+    {
+     "path": "Data/Cursors/SCCSell.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCSell.ani",
+     "size": 1672
+    },
+    {
+     "path": "Data/Cursors/SCCSniper.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCSniper.ani",
+     "size": 15636
+    },
+    {
+     "path": "Data/Cursors/SCCSpyDrone.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCSpyDrone.ani",
+     "size": 1632
+    },
+    {
+     "path": "Data/Cursors/SCCStop.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCStop.ani",
+     "size": 882
+    },
+    {
+     "path": "Data/Cursors/SCCTNTAttack.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCTNTAttack.ani",
+     "size": 4744
+    },
+    {
+     "path": "Data/Cursors/SCCTimedChg.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCTimedChg.ani",
+     "size": 8634
+    },
+    {
+     "path": "Data/Cursors/SCCWaypoint.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCWaypoint.ani",
+     "size": 1676
+    },
+    {
+     "path": "Data/Cursors/SCCWaypoint_S.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/SCCWaypoint_S.ani",
+     "size": 1682
+    },
+    {
+     "path": "Data/Cursors/sccattack.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/sccattack.ani",
+     "size": 30246
+    },
+    {
+     "path": "Data/Cursors/sccmove.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/sccmove.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/sccpointer.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/sccpointer.ani",
+     "size": 884
+    },
+    {
+     "path": "Data/Cursors/sccpointer.cur",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/sccpointer.cur",
+     "size": 4286
+    },
+    {
+     "path": "Data/Cursors/sccscroll0.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/sccscroll0.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/sccscroll1.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/sccscroll1.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/sccscroll2.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/sccscroll2.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/sccscroll3.ani",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/Data/Cursors/sccscroll3.ani",
+     "size": 4362
+    },
+    {
+     "path": "MiedingerCnC.ttf",
+     "url": "https://gen.insave.ovh/conditionzero/Mod/MiedingerCnC.ttf",
+     "size": 88352
+    }
+   ]
+  },
+  {
+   "id": "cnc-ww2",
+   "name": "C&C World War II",
+   "version": "0.28",
+   "badge": "Total conversion",
+   "description": "World War II armies, units and maps. Big download.",
+   "descriptionAr": "جيوش ووحدات وخرائط الحرب العالمية الثانية. تحميل كبير.",
+   "folder": "C&C World War II",
+   "size": 2430232843,
+   "files": [
+    {
+     "path": "!W3D.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21W3D.big",
+     "size": 184549391
+    },
+    {
+     "path": "!WWIIAudio.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIIAudio.big",
+     "size": 419063639
+    },
+    {
+     "path": "!WWIIEnglish.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIIEnglish.big",
+     "size": 544228
+    },
+    {
+     "path": "!WWIIIni.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIIIni.big",
+     "size": 13463499
+    },
+    {
+     "path": "!WWIIMaps.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIIMaps.big",
+     "size": 23679665
+    },
+    {
+     "path": "!WWIIMovies.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIIMovies.big",
+     "size": 37362343
+    },
+    {
+     "path": "!WWIITerrain.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIITerrain.big",
+     "size": 105644984
+    },
+    {
+     "path": "!WWIITexturesPart1.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIITexturesPart1.big",
+     "size": 215758740
+    },
+    {
+     "path": "!WWIITexturesPart2.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIITexturesPart2.big",
+     "size": 177262607
+    },
+    {
+     "path": "!WWIITexturesPart3.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIITexturesPart3.big",
+     "size": 469587179
+    },
+    {
+     "path": "!WWIITexturesPart4.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIITexturesPart4.big",
+     "size": 349154694
+    },
+    {
+     "path": "!WWIITracks.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIITracks.big",
+     "size": 160750057
+    },
+    {
+     "path": "!WWIIW3D.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIIW3D.big",
+     "size": 261418200
+    },
+    {
+     "path": "!WWIIWaterPlane.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIIWaterPlane.big",
+     "size": 526872
+    },
+    {
+     "path": "!WWIIWindow.big",
+     "url": "https://gen.insave.ovh/ww2/prod/%21WWIIWindow.big",
+     "size": 8771309
+    },
+    {
+     "path": "Ariag.ttf",
+     "url": "https://gen.insave.ovh/ww2/prod/Ariag.ttf",
+     "size": 222472
+    },
+    {
+     "path": "AudioChineseZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioChineseZH.big",
+     "size": 24
+    },
+    {
+     "path": "AudioEnglishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioEnglishZH.big",
+     "size": 24
+    },
+    {
+     "path": "AudioFrenchZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioFrenchZH.big",
+     "size": 24
+    },
+    {
+     "path": "AudioGermanZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioGermanZH.big",
+     "size": 24
+    },
+    {
+     "path": "AudioItalianZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioItalianZH.big",
+     "size": 24
+    },
+    {
+     "path": "AudioKoreanZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioKoreanZH.big",
+     "size": 24
+    },
+    {
+     "path": "AudioPolishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioPolishZH.big",
+     "size": 24
+    },
+    {
+     "path": "AudioSpanishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioSpanishZH.big",
+     "size": 24
+    },
+    {
+     "path": "AudioZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/AudioZH.big",
+     "size": 24
+    },
+    {
+     "path": "BrazilianZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/BrazilianZH.big",
+     "size": 24
+    },
+    {
+     "path": "ChineseZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/ChineseZH.big",
+     "size": 24
+    },
+    {
+     "path": "Data/Cursors/SCCAttMov.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCAttMov.ani",
+     "size": 30230
+    },
+    {
+     "path": "Data/Cursors/SCCAttMov_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCAttMov_S.ani",
+     "size": 1670
+    },
+    {
+     "path": "Data/Cursors/SCCAttack_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCAttack_S.ani",
+     "size": 1666
+    },
+    {
+     "path": "Data/Cursors/SCCCashHack.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCCashHack.ani",
+     "size": 7122
+    },
+    {
+     "path": "Data/Cursors/SCCEnter.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCEnter.ani",
+     "size": 2440
+    },
+    {
+     "path": "Data/Cursors/SCCEnter_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCEnter_S.ani",
+     "size": 2446
+    },
+    {
+     "path": "Data/Cursors/SCCExit.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCExit.ani",
+     "size": 2436
+    },
+    {
+     "path": "Data/Cursors/SCCFriendly.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCFriendly.ani",
+     "size": 6344
+    },
+    {
+     "path": "Data/Cursors/SCCFriendly_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCFriendly_S.ani",
+     "size": 6358
+    },
+    {
+     "path": "Data/Cursors/SCCGuard.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCGuard.ani",
+     "size": 1616
+    },
+    {
+     "path": "Data/Cursors/SCCHeal.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCHeal.ani",
+     "size": 2478
+    },
+    {
+     "path": "Data/Cursors/SCCHostile.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCHostile.ani",
+     "size": 3270
+    },
+    {
+     "path": "Data/Cursors/SCCHostile2.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCHostile2.ani",
+     "size": 8634
+    },
+    {
+     "path": "Data/Cursors/SCCHostile3.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCHostile3.ani",
+     "size": 25792
+    },
+    {
+     "path": "Data/Cursors/SCCHostile_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCHostile_S.ani",
+     "size": 1674
+    },
+    {
+     "path": "Data/Cursors/SCCKnifeAttack.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCKnifeAttack.ani",
+     "size": 3966
+    },
+    {
+     "path": "Data/Cursors/SCCMove_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCMove_S.ani",
+     "size": 1664
+    },
+    {
+     "path": "Data/Cursors/SCCNoAction.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCNoAction.ani",
+     "size": 886
+    },
+    {
+     "path": "Data/Cursors/SCCNoAction_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCNoAction_S.ani",
+     "size": 892
+    },
+    {
+     "path": "Data/Cursors/SCCNoBomb.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCNoBomb.ani",
+     "size": 886
+    },
+    {
+     "path": "Data/Cursors/SCCNoEntry.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCNoEntry.ani",
+     "size": 1676
+    },
+    {
+     "path": "Data/Cursors/SCCNoEntry_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCNoEntry_S.ani",
+     "size": 1682
+    },
+    {
+     "path": "Data/Cursors/SCCNoKnife.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCNoKnife.ani",
+     "size": 886
+    },
+    {
+     "path": "Data/Cursors/SCCOutrange.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCOutrange.ani",
+     "size": 16460
+    },
+    {
+     "path": "Data/Cursors/SCCPlace.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCPlace.ani",
+     "size": 1680
+    },
+    {
+     "path": "Data/Cursors/SCCPlaceBeacon.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCPlaceBeacon.ani",
+     "size": 7078
+    },
+    {
+     "path": "Data/Cursors/SCCRallyPnt.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCRallyPnt.ani",
+     "size": 4064
+    },
+    {
+     "path": "Data/Cursors/SCCRallyPnt_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCRallyPnt_S.ani",
+     "size": 1668
+    },
+    {
+     "path": "Data/Cursors/SCCRemoteChg.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCRemoteChg.ani",
+     "size": 9356
+    },
+    {
+     "path": "Data/Cursors/SCCRepair.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCRepair.ani",
+     "size": 5640
+    },
+    {
+     "path": "Data/Cursors/SCCResumeC.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCResumeC.ani",
+     "size": 17970
+    },
+    {
+     "path": "Data/Cursors/SCCSDIUplink.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCSDIUplink.ani",
+     "size": 16460
+    },
+    {
+     "path": "Data/Cursors/SCCScroll4.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCScroll4.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/SCCScroll5.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCScroll5.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/SCCScroll6.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCScroll6.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/SCCScroll7.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCScroll7.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/SCCSelect.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCSelect.ani",
+     "size": 7162
+    },
+    {
+     "path": "Data/Cursors/SCCSell.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCSell.ani",
+     "size": 1656
+    },
+    {
+     "path": "Data/Cursors/SCCSniper.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCSniper.ani",
+     "size": 15636
+    },
+    {
+     "path": "Data/Cursors/SCCSpyDrone.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCSpyDrone.ani",
+     "size": 1616
+    },
+    {
+     "path": "Data/Cursors/SCCStop.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCStop.ani",
+     "size": 882
+    },
+    {
+     "path": "Data/Cursors/SCCTNTAttack.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCTNTAttack.ani",
+     "size": 4744
+    },
+    {
+     "path": "Data/Cursors/SCCTimedChg.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCTimedChg.ani",
+     "size": 8582
+    },
+    {
+     "path": "Data/Cursors/SCCWaypoint.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCWaypoint.ani",
+     "size": 1676
+    },
+    {
+     "path": "Data/Cursors/SCCWaypoint_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/SCCWaypoint_S.ani",
+     "size": 1682
+    },
+    {
+     "path": "Data/Cursors/sccattack.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/sccattack.ani",
+     "size": 6398
+    },
+    {
+     "path": "Data/Cursors/sccmove.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/sccmove.ani",
+     "size": 5638
+    },
+    {
+     "path": "Data/Cursors/sccpointer.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/sccpointer.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/sccscroll0.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/sccscroll0.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/sccscroll1.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/sccscroll1.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/sccscroll2.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/sccscroll2.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Cursors/sccscroll3.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Cursors/sccscroll3.ani",
+     "size": 888
+    },
+    {
+     "path": "Data/Editor/Molds/Bowl.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Bowl.W3D",
+     "size": 30346
+    },
+    {
+     "path": "Data/Editor/Molds/Box.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Box.W3D",
+     "size": 40086
+    },
+    {
+     "path": "Data/Editor/Molds/Box_b.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Box_b.W3D",
+     "size": 1374
+    },
+    {
+     "path": "Data/Editor/Molds/Box_c.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Box_c.W3D",
+     "size": 1374
+    },
+    {
+     "path": "Data/Editor/Molds/CurvedRamp.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/CurvedRamp.W3D",
+     "size": 20006
+    },
+    {
+     "path": "Data/Editor/Molds/Hemisphere.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Hemisphere.W3D",
+     "size": 32774
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh1_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh1_0.W3D",
+     "size": 1854
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh1_b_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh1_b_0.W3D",
+     "size": 2134
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh1_c_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh1_c_0.W3D",
+     "size": 2134
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh1_n45.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh1_n45.W3D",
+     "size": 1854
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh2_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh2_0.W3D",
+     "size": 76202
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh2_n45.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh2_n45.W3D",
+     "size": 76202
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh3_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh3_0.W3D",
+     "size": 74018
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh3_n45.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh3_n45.W3D",
+     "size": 74018
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh4_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh4_0.W3D",
+     "size": 2918
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh5_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh5_0.W3D",
+     "size": 2598
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh5_n45.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh5_n45.W3D",
+     "size": 2598
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh6_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh6_0.W3D",
+     "size": 8826
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh7_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh7_0.W3D",
+     "size": 1542
+    },
+    {
+     "path": "Data/Editor/Molds/Mesh7_b_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mesh7_b_0.W3D",
+     "size": 1598
+    },
+    {
+     "path": "Data/Editor/Molds/Mountain.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Mountain.W3D",
+     "size": 56232
+    },
+    {
+     "path": "Data/Editor/Molds/Pyramid.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Pyramid.W3D",
+     "size": 958
+    },
+    {
+     "path": "Data/Editor/Molds/Ramp.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Ramp.W3D",
+     "size": 20006
+    },
+    {
+     "path": "Data/Editor/Molds/Ramp2_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Ramp2_0.W3D",
+     "size": 550
+    },
+    {
+     "path": "Data/Editor/Molds/Ramp3_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Ramp3_0.W3D",
+     "size": 2334
+    },
+    {
+     "path": "Data/Editor/Molds/Rect1_n45.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Rect1_n45.W3D",
+     "size": 1542
+    },
+    {
+     "path": "Data/Editor/Molds/Rect2_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Rect2_0.W3D",
+     "size": 1374
+    },
+    {
+     "path": "Data/Editor/Molds/Rect2_n45.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Rect2_n45.W3D",
+     "size": 1542
+    },
+    {
+     "path": "Data/Editor/Molds/Rect3_0.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Rect3_0.W3D",
+     "size": 1542
+    },
+    {
+     "path": "Data/Editor/Molds/Rhombus.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Rhombus.W3D",
+     "size": 38502
+    },
+    {
+     "path": "Data/Editor/Molds/Torus.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Torus.W3D",
+     "size": 26814
+    },
+    {
+     "path": "Data/Editor/Molds/Volcano.W3D",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/Editor/Molds/Volcano.W3D",
+     "size": 11542
+    },
+    {
+     "path": "Data/English/generals.csf",
+     "url": "https://gen.insave.ovh/ww2/prod/Data/English/generals.csf",
+     "size": 519359
+    },
+    {
+     "path": "EnglishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/EnglishZH.big",
+     "size": 24
+    },
+    {
+     "path": "FrenchZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/FrenchZH.big",
+     "size": 24
+    },
+    {
+     "path": "GenArial.ttf",
+     "url": "https://gen.insave.ovh/ww2/prod/GenArial.ttf",
+     "size": 301316
+    },
+    {
+     "path": "GenTool/fullviewport.dat",
+     "url": "https://gen.insave.ovh/ww2/prod/GenTool/fullviewport.dat",
+     "size": 1
+    },
+    {
+     "path": "GermanZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/GermanZH.big",
+     "size": 24
+    },
+    {
+     "path": "INIZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/INIZH.big",
+     "size": 24
+    },
+    {
+     "path": "ItalianZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/ItalianZH.big",
+     "size": 24
+    },
+    {
+     "path": "KoreanZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/KoreanZH.big",
+     "size": 24
+    },
+    {
+     "path": "MapsZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/MapsZH.big",
+     "size": 24
+    },
+    {
+     "path": "Music.big",
+     "url": "https://gen.insave.ovh/ww2/prod/Music.big",
+     "size": 24
+    },
+    {
+     "path": "PatchZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/PatchZH.big",
+     "size": 24
+    },
+    {
+     "path": "PolishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/PolishZH.big",
+     "size": 24
+    },
+    {
+     "path": "SCCAttMov.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCAttMov.ani",
+     "size": 30230
+    },
+    {
+     "path": "SCCAttMov_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCAttMov_S.ani",
+     "size": 1670
+    },
+    {
+     "path": "SCCAttack_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCAttack_S.ani",
+     "size": 1666
+    },
+    {
+     "path": "SCCCashHack.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCCashHack.ani",
+     "size": 7122
+    },
+    {
+     "path": "SCCEnter.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCEnter.ani",
+     "size": 2440
+    },
+    {
+     "path": "SCCEnter_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCEnter_S.ani",
+     "size": 2446
+    },
+    {
+     "path": "SCCExit.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCExit.ani",
+     "size": 2436
+    },
+    {
+     "path": "SCCFriendly.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCFriendly.ani",
+     "size": 6344
+    },
+    {
+     "path": "SCCFriendly_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCFriendly_S.ani",
+     "size": 6358
+    },
+    {
+     "path": "SCCGuard.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCGuard.ani",
+     "size": 1616
+    },
+    {
+     "path": "SCCHeal.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCHeal.ani",
+     "size": 2478
+    },
+    {
+     "path": "SCCHostile.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCHostile.ani",
+     "size": 3270
+    },
+    {
+     "path": "SCCHostile2.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCHostile2.ani",
+     "size": 8634
+    },
+    {
+     "path": "SCCHostile3.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCHostile3.ani",
+     "size": 25792
+    },
+    {
+     "path": "SCCHostile_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCHostile_S.ani",
+     "size": 1674
+    },
+    {
+     "path": "SCCKnifeAttack.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCKnifeAttack.ani",
+     "size": 3966
+    },
+    {
+     "path": "SCCMove_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCMove_S.ani",
+     "size": 1664
+    },
+    {
+     "path": "SCCNoAction.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCNoAction.ani",
+     "size": 886
+    },
+    {
+     "path": "SCCNoAction_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCNoAction_S.ani",
+     "size": 892
+    },
+    {
+     "path": "SCCNoBomb.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCNoBomb.ani",
+     "size": 886
+    },
+    {
+     "path": "SCCNoEntry.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCNoEntry.ani",
+     "size": 1676
+    },
+    {
+     "path": "SCCNoEntry_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCNoEntry_S.ani",
+     "size": 1682
+    },
+    {
+     "path": "SCCNoKnife.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCNoKnife.ani",
+     "size": 886
+    },
+    {
+     "path": "SCCOutrange.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCOutrange.ani",
+     "size": 16460
+    },
+    {
+     "path": "SCCPlace.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCPlace.ani",
+     "size": 1680
+    },
+    {
+     "path": "SCCPlaceBeacon.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCPlaceBeacon.ani",
+     "size": 7078
+    },
+    {
+     "path": "SCCRallyPnt.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCRallyPnt.ani",
+     "size": 4064
+    },
+    {
+     "path": "SCCRallyPnt_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCRallyPnt_S.ani",
+     "size": 1668
+    },
+    {
+     "path": "SCCRemoteChg.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCRemoteChg.ani",
+     "size": 9356
+    },
+    {
+     "path": "SCCRepair.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCRepair.ani",
+     "size": 5640
+    },
+    {
+     "path": "SCCResumeC.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCResumeC.ani",
+     "size": 17970
+    },
+    {
+     "path": "SCCSDIUplink.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCSDIUplink.ani",
+     "size": 16460
+    },
+    {
+     "path": "SCCScroll4.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCScroll4.ani",
+     "size": 888
+    },
+    {
+     "path": "SCCScroll5.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCScroll5.ani",
+     "size": 888
+    },
+    {
+     "path": "SCCScroll6.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCScroll6.ani",
+     "size": 888
+    },
+    {
+     "path": "SCCScroll7.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCScroll7.ani",
+     "size": 888
+    },
+    {
+     "path": "SCCSelect.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCSelect.ani",
+     "size": 7162
+    },
+    {
+     "path": "SCCSell.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCSell.ani",
+     "size": 1656
+    },
+    {
+     "path": "SCCSniper.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCSniper.ani",
+     "size": 15636
+    },
+    {
+     "path": "SCCSpyDrone.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCSpyDrone.ani",
+     "size": 1616
+    },
+    {
+     "path": "SCCStop.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCStop.ani",
+     "size": 882
+    },
+    {
+     "path": "SCCTNTAttack.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCTNTAttack.ani",
+     "size": 4744
+    },
+    {
+     "path": "SCCTimedChg.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCTimedChg.ani",
+     "size": 8582
+    },
+    {
+     "path": "SCCWaypoint.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCWaypoint.ani",
+     "size": 1676
+    },
+    {
+     "path": "SCCWaypoint_S.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/SCCWaypoint_S.ani",
+     "size": 1682
+    },
+    {
+     "path": "SpanishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpanishZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechBrazilianZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechBrazilianZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechChineseZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechChineseZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechEnglishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechEnglishZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechFrenchZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechFrenchZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechGermanZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechGermanZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechItalianZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechItalianZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechKoreanZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechKoreanZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechPolishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechPolishZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechSpanishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechSpanishZH.big",
+     "size": 24
+    },
+    {
+     "path": "SpeechZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/SpeechZH.big",
+     "size": 24
+    },
+    {
+     "path": "TerrainZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/TerrainZH.big",
+     "size": 24
+    },
+    {
+     "path": "TexturesZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/TexturesZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DChineseZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DChineseZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DEnglishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DEnglishZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DFrenchZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DFrenchZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DGerman2ZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DGerman2ZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DGermanZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DGermanZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DItalianZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DItalianZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DKoreanZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DKoreanZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DPolishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DPolishZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DSpanishZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DSpanishZH.big",
+     "size": 24
+    },
+    {
+     "path": "W3DZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/W3DZH.big",
+     "size": 24
+    },
+    {
+     "path": "WindowZH.big",
+     "url": "https://gen.insave.ovh/ww2/prod/WindowZH.big",
+     "size": 24
+    },
+    {
+     "path": "d3d8.cfg",
+     "url": "https://gen.insave.ovh/ww2/prod/d3d8.cfg",
+     "size": 327
+    },
+    {
+     "path": "fullviewport.dat",
+     "url": "https://gen.insave.ovh/ww2/prod/fullviewport.dat",
+     "size": 1
+    },
+    {
+     "path": "generals.csf",
+     "url": "https://gen.insave.ovh/ww2/prod/generals.csf",
+     "size": 505030
+    },
+    {
+     "path": "sccattack.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/sccattack.ani",
+     "size": 6398
+    },
+    {
+     "path": "sccmove.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/sccmove.ani",
+     "size": 5638
+    },
+    {
+     "path": "sccpointer.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/sccpointer.ani",
+     "size": 4362
+    },
+    {
+     "path": "sccscroll0.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/sccscroll0.ani",
+     "size": 888
+    },
+    {
+     "path": "sccscroll1.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/sccscroll1.ani",
+     "size": 888
+    },
+    {
+     "path": "sccscroll2.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/sccscroll2.ani",
+     "size": 888
+    },
+    {
+     "path": "sccscroll3.ani",
+     "url": "https://gen.insave.ovh/ww2/prod/sccscroll3.ani",
+     "size": 888
+    }
+   ]
   }
  ]
 }
