@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "mods": [
   {
    "id": "shockwave",
@@ -33,6 +33,38 @@
      "folder": "ShockWave Chaos",
      "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/SHWGoodBalanceModdb.zip",
      "archiveSize": 389375473
+    },
+    {
+     "id": "shockwave-public-beta",
+     "name": "C&C Shockwave Public Beta",
+     "version": "1.25 Beta 8",
+     "badge": "Add-on • Untested",
+     "description": "New beta version of ShockWave. Needs ShockWave. Do not use with Single Player or Chaos. Untested on Android yet.",
+     "descriptionAr": "نسخة تجريبية جديدة من شوك ويف. يحتاج شوك ويف. لا تستخدمه مع اللاعب الفردي أو كيوس. غير مختبر على أندرويد بعد.",
+     "folder": "ShockWave Public Beta",
+     "size": 372497898,
+     "files": [
+      {
+       "path": "!!!SHW_Intrnl_Art.gib",
+       "url": "https://gen.insave.ovh/shockwave/shockwave-public-beta-individual-files/%21%21%21SHW_Intrnl_Art.gib",
+       "size": 255909963
+      },
+      {
+       "path": "!!!SHW_Intrnl_Main.gib",
+       "url": "https://gen.insave.ovh/shockwave/shockwave-public-beta-individual-files/%21%21%21SHW_Intrnl_Main.gib",
+       "size": 83759983
+      },
+      {
+       "path": "!!!SHW_Intrnl_Maps.gib",
+       "url": "https://gen.insave.ovh/shockwave/shockwave-public-beta-individual-files/%21%21%21SHW_Intrnl_Maps.gib",
+       "size": 32827928
+      },
+      {
+       "path": "!Shw_ini.gib",
+       "url": "https://gen.insave.ovh/shockwave/shockwave-public-beta-individual-files/%21Shw_ini.gib",
+       "size": 24
+      }
+     ]
     }
    ]
   },
@@ -80,6 +112,131 @@
      "folder": "Rise of the Reds Navy",
      "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ROTR.Navy.zip",
      "archiveSize": 32149373
+    },
+    {
+     "id": "rotr-anti-thesis",
+     "name": "Anti Thesis Patch",
+     "version": "0.7 HOTFIX V2",
+     "badge": "Add-on • Untested",
+     "description": "Big balance and gameplay patch for Rise of the Reds. Use one big patch at a time, not with Hanpatch. Untested on Android yet.",
+     "descriptionAr": "باتش كبير للتوازن وأسلوب اللعب لرايز أوف ذا ريدز. استخدم باتشاً كبيراً واحداً فقط، وليس مع هان باتش. غير مختبر على أندرويد بعد.",
+     "folder": "RotR Anti Thesis Patch",
+     "size": 830163827,
+     "files": [
+      {
+       "path": "!!!!!!!!!!!!ATP_PR_Art_V0.7.big",
+       "url": "https://gen.insave.ovh/atp/atp-files/%21%21%21%21%21%21%21%21%21%21%21%21ATP_PR_Art_V0.7.big",
+       "size": 447233915
+      },
+      {
+       "path": "!!!!!!!!!!!!ATP_PR_Data_V0.7.big",
+       "url": "https://gen.insave.ovh/atp/atp-files/%21%21%21%21%21%21%21%21%21%21%21%21ATP_PR_Data_V0.7.big",
+       "size": 382413181
+      },
+      {
+       "path": "!!!!!!!!!!!!ATP_PR_Misc_V0.7.big",
+       "url": "https://gen.insave.ovh/atp/atp-files/%21%21%21%21%21%21%21%21%21%21%21%21ATP_PR_Misc_V0.7.big",
+       "size": 516731
+      }
+     ]
+    },
+    {
+     "id": "rotr-epa",
+     "name": "Empire Pacific Alliance",
+     "version": "1.1 final",
+     "badge": "Add-on • Untested",
+     "description": "New Pacific faction for Rise of the Reds. Use one big patch at a time, not with Hanpatch. Untested on Android yet.",
+     "descriptionAr": "فصيل جديد من المحيط الهادئ لرايز أوف ذا ريدز. استخدم باتشاً كبيراً واحداً فقط، وليس مع هان باتش. غير مختبر على أندرويد بعد.",
+     "folder": "RotR Empire Pacific Alliance",
+     "size": 1287049676,
+     "files": [
+      {
+       "path": "!!!!!!!!!!ROTRJapan3BPack1.big",
+       "url": "https://gen.insave.ovh/rotrepa/rotrepaA/%21%21%21%21%21%21%21%21%21%21ROTRJapan3BPack1.big",
+       "size": 576629799
+      },
+      {
+       "path": "!!!!!!!!!!ROTRJapan3BPack2.big",
+       "url": "https://gen.insave.ovh/rotrepa/rotrepaA/%21%21%21%21%21%21%21%21%21%21ROTRJapan3BPack2.big",
+       "size": 677080203
+      },
+      {
+       "path": "!!!!!!!!!!ROTRJapan3BPack3.big",
+       "url": "https://gen.insave.ovh/rotrepa/rotrepaA/%21%21%21%21%21%21%21%21%21%21ROTRJapan3BPack3.big",
+       "size": 30691389
+      },
+      {
+       "path": "!!!!!!!!!!ROTRJapanScripts.big",
+       "url": "https://gen.insave.ovh/rotrepa/rotrepaA/%21%21%21%21%21%21%21%21%21%21ROTRJapanScripts.big",
+       "size": 2648285
+      }
+     ]
+    },
+    {
+     "id": "rotr-hanpatch-easter-eggs",
+     "name": "Hanpatch Easter Egg Units",
+     "version": "v1",
+     "badge": "Add-on • Untested",
+     "description": "Secret fun units for Hanpatch. Needs Hanpatch. Untested on Android yet.",
+     "descriptionAr": "وحدات سرية ممتعة لهان باتش. يحتاج هان باتش. غير مختبر على أندرويد بعد.",
+     "folder": "RotR Hanpatch Easter Eggs",
+     "archiveUrl": "https://gen.insave.ovh/rotr/easter-eggs/HanPatchEasterEggs.zip",
+     "archiveSize": 913,
+     "requiresId": "rotr-hanpatch"
+    },
+    {
+     "id": "rotr-epa-mech",
+     "name": "EPA Active MechFactions",
+     "version": "1.0",
+     "badge": "Add-on • Untested",
+     "description": "Mech factions option for Empire Pacific Alliance. Needs Empire Pacific Alliance. Untested on Android yet.",
+     "descriptionAr": "خيار فصائل الروبوتات لإمباير باسيفيك. يحتاج إمباير باسيفيك ألاينس. غير مختبر على أندرويد بعد.",
+     "folder": "RotR EPA Mech",
+     "size": 7475,
+     "files": [
+      {
+       "path": "!!!!!!!!!!!!!!!!!ROTRJapan3BMechFactions.big",
+       "url": "https://gen.insave.ovh/rotrepa/CNC_EPAADONB/%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21ROTRJapan3BMechFactions.big",
+       "size": 7475
+      }
+     ],
+     "requiresId": "rotr-epa"
+    },
+    {
+     "id": "rotr-epa-music",
+     "name": "Unoficial Music facctions",
+     "version": "1",
+     "badge": "Add-on • Untested",
+     "description": "Extra music for Empire Pacific Alliance. Needs Empire Pacific Alliance. Untested on Android yet.",
+     "descriptionAr": "موسيقى إضافية لإمباير باسيفيك. يحتاج إمباير باسيفيك ألاينس. غير مختبر على أندرويد بعد.",
+     "folder": "RotR EPA Music",
+     "size": 277027784,
+     "files": [
+      {
+       "path": "!!!!!!!!!!!!!!ROTRJapanFactionsMusic.big",
+       "url": "https://gen.insave.ovh/rotrepa/rotrepaM/%21%21%21%21%21%21%21%21%21%21%21%21%21%21ROTRJapanFactionsMusic.big",
+       "size": 277027784
+      }
+     ],
+     "requiresId": "rotr-epa"
+    },
+    {
+     "id": "rotr-atp-boss",
+     "name": "ATP Boss Addon",
+     "version": "V1",
+     "badge": "Add-on • Untested",
+     "description": "Boss general for Anti Thesis Patch. Needs Anti Thesis Patch. Untested on Android yet.",
+     "descriptionAr": "جنرال زعيم لأنتي ثيسيس باتش. يحتاج أنتي ثيسيس باتش. غير مختبر على أندرويد بعد.",
+     "folder": "RotR ATP Boss",
+     "size": 4298,
+     "files": [
+      {
+       "path": "!!!!!!!!!!!!!!!!!!!!!!!!!!!ATP-Boss-Addon.big",
+       "url": "https://gen.insave.ovh/atp/boss-addon-atp/%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21%21ATP-Boss-Addon.big",
+       "size": 4298
+      }
+     ],
+     "requiresId": "rotr-anti-thesis"
     }
    ]
   },
@@ -92,7 +249,86 @@
    "descriptionAr": "وحدات خارقة وجنرالات أقوياء وأسلحة مجنونة. صور HD مدمجة.",
    "folder": "Contra X",
    "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Contra.x.beta.2.zip",
-   "archiveSize": 1367546242
+   "archiveSize": 1367546242,
+   "addons": [
+    {
+     "id": "contra-music-enhanced",
+     "name": "Contra Enhanced Soundtrack",
+     "version": "10.0.2 Beta 2 Patch 1",
+     "badge": "Add-on • Untested",
+     "description": "Enhanced music for Contra. Needs Contra. Untested on Android yet.",
+     "descriptionAr": "موسيقى محسنة لكونترا. يحتاج كونترا. غير مختبر على أندرويد بعد.",
+     "folder": "Contra Enhanced Soundtrack",
+     "archiveUrl": "https://gen.insave.ovh/contra/contra-addons/ContraMusicEnhanced.rar",
+     "archiveSize": 208603257
+    },
+    {
+     "id": "contra-music-the-score",
+     "name": "Contra The Score Soundtrack",
+     "version": "10.0.2 Beta 2 Patch 1",
+     "badge": "Add-on • Untested",
+     "description": "The Score music for Contra. Needs Contra. Untested on Android yet.",
+     "descriptionAr": "موسيقى ذا سكور لكونترا. يحتاج كونترا. غير مختبر على أندرويد بعد.",
+     "folder": "Contra The Score Soundtrack",
+     "archiveUrl": "https://gen.insave.ovh/contra/contra-addons/ContraMusicTheScore.rar",
+     "archiveSize": 180711219
+    },
+    {
+     "id": "contra-funny-portraits",
+     "name": "Contra Funny General Portraits",
+     "version": "10.0.1 Beta 2",
+     "badge": "Add-on • Untested",
+     "description": "Funny general pictures for Contra. Needs Contra. Untested on Android yet.",
+     "descriptionAr": "صور جنرالات مضحكة لكونترا. يحتاج كونترا. غير مختبر على أندرويد بعد.",
+     "folder": "Contra Funny General Portraits",
+     "archiveUrl": "https://gen.insave.ovh/contra/contra-addons/ContraFunnyGenPics.rar",
+     "archiveSize": 7141509
+    },
+    {
+     "id": "contra-native-voices",
+     "name": "Contra Native Unit Voices",
+     "version": "10.0.2 Beta 2",
+     "badge": "Add-on • Untested",
+     "description": "Native language unit voices for Contra. Needs Contra. Untested on Android yet.",
+     "descriptionAr": "أصوات وحدات بلغاتها الأصلية لكونترا. يحتاج كونترا. غير مختبر على أندرويد بعد.",
+     "folder": "Contra Native Unit Voices",
+     "archiveUrl": "https://gen.insave.ovh/contra/contra-addons/ContraNatVO.rar",
+     "archiveSize": 83277346
+    },
+    {
+     "id": "contra-disable-fog",
+     "name": "Contra Disable Fog Effects",
+     "version": "10.0.2 Beta 2 Patch 1",
+     "badge": "Add-on • Untested",
+     "description": "Turns off fog effects, can help weak phones. Needs Contra. Untested on Android yet.",
+     "descriptionAr": "يوقف تأثيرات الضباب ويمكن أن يساعد الهواتف الضعيفة. يحتاج كونترا. غير مختبر على أندرويد بعد.",
+     "folder": "Contra Disable Fog Effects",
+     "archiveUrl": "https://gen.insave.ovh/contra/contra-addons/ContraFogOff.rar",
+     "archiveSize": 303
+    },
+    {
+     "id": "contra-disable-water",
+     "name": "Contra Disable Water Effects",
+     "version": "10.0.1 Beta 2",
+     "badge": "Add-on • Untested",
+     "description": "Turns off water effects, can help weak phones. Needs Contra. Untested on Android yet.",
+     "descriptionAr": "يوقف تأثيرات الماء ويمكن أن يساعد الهواتف الضعيفة. يحتاج كونترا. غير مختبر على أندرويد بعد.",
+     "folder": "Contra Disable Water Effects",
+     "archiveUrl": "https://gen.insave.ovh/contra/contra-addons/ContraWaterEffectsOff.rar",
+     "archiveSize": 79357
+    },
+    {
+     "id": "contra-disable-props",
+     "name": "Contra Disable Extra Building Props",
+     "version": "10.0.1 Beta 2",
+     "badge": "Add-on • Untested",
+     "description": "Removes extra building decoration, can help weak phones. Needs Contra. Untested on Android yet.",
+     "descriptionAr": "يزيل زينة المباني الإضافية ويمكن أن يساعد الهواتف الضعيفة. يحتاج كونترا. غير مختبر على أندرويد بعد.",
+     "folder": "Contra Disable Extra Building Props",
+     "archiveUrl": "https://gen.insave.ovh/contra/contra-addons/ContraExtraBuildingPropsOff.rar",
+     "archiveSize": 2541
+    }
+   ]
   },
   {
    "id": "nproject",
@@ -3179,6 +3415,2642 @@
      "path": "Data/generals.str",
      "url": "https://gen.insave.ovh/gencon/gencon/Data/generals.str",
      "size": 359749
+    }
+   ]
+  },
+  {
+   "id": "power-of-the-west",
+   "name": "The Power of the West",
+   "version": "1.7.5.0",
+   "badge": "Total conversion • Untested",
+   "description": "New models, units and gameplay upgrade for Zero Hour. Untested on Android yet.",
+   "descriptionAr": "موديلات ووحدات وتطوير لأسلوب لعب زيرو آور. غير مختبر على أندرويد بعد.",
+   "folder": "The Power of the West",
+   "size": 1196934534,
+   "files": [
+    {
+     "path": "!0_TPOTW_V2A.big",
+     "url": "https://gen.insave.ovh/tpotw/TPOTWFile/%210_TPOTW_V2A.big",
+     "size": 865719645
+    },
+    {
+     "path": "!0_TPOTW_V2D.big",
+     "url": "https://gen.insave.ovh/tpotw/TPOTWFile/%210_TPOTW_V2D.big",
+     "size": 321666634
+    },
+    {
+     "path": "!0_TPOTW_V2M.big",
+     "url": "https://gen.insave.ovh/tpotw/TPOTWFile/%210_TPOTW_V2M.big",
+     "size": 1052794
+    },
+    {
+     "path": "!0_TPOTW_V2S.big",
+     "url": "https://gen.insave.ovh/tpotw/TPOTWFile/%210_TPOTW_V2S.big",
+     "size": 1903
+    },
+    {
+     "path": "!0_TPOTW_V2W.big",
+     "url": "https://gen.insave.ovh/tpotw/TPOTWFile/%210_TPOTW_V2W.big",
+     "size": 8493558
+    }
+   ]
+  },
+  {
+   "id": "tiberian-dawn-redux",
+   "name": "C&C Tiberian Dawn Redux",
+   "version": "1.5.5 GenLauncherFix 2.4",
+   "badge": "Total conversion • Untested",
+   "description": "Classic Tiberian Dawn armies, GDI and Nod, in Zero Hour. Big download. Untested on Android yet.",
+   "descriptionAr": "جيوش تيبيريان داون الكلاسيكية GDI وNod في زيرو آور. تحميل كبير. غير مختبر على أندرويد بعد.",
+   "folder": "Tiberian Dawn Redux",
+   "size": 3102637107,
+   "files": [
+    {
+     "path": "00_CCTDRDXAI.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXAI.big",
+     "size": 3343940
+    },
+    {
+     "path": "00_CCTDRDXART.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXART.big",
+     "size": 490368372
+    },
+    {
+     "path": "00_CCTDRDXAUDIO.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXAUDIO.big",
+     "size": 324034483
+    },
+    {
+     "path": "00_CCTDRDXINI.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXINI.big",
+     "size": 18838891
+    },
+    {
+     "path": "00_CCTDRDXLANGUAGE.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXLANGUAGE.big",
+     "size": 22781227
+    },
+    {
+     "path": "00_CCTDRDXMAPS.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXMAPS.big",
+     "size": 59319905
+    },
+    {
+     "path": "00_CCTDRDXSHADERS.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXSHADERS.big",
+     "size": 67
+    },
+    {
+     "path": "00_CCTDRDXSHADERS2.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXSHADERS2.big",
+     "size": 67
+    },
+    {
+     "path": "00_CCTDRDXTERRAIN.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXTERRAIN.big",
+     "size": 113424541
+    },
+    {
+     "path": "00_CCTDRDXWINDOW.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/00_CCTDRDXWINDOW.big",
+     "size": 8509008
+    },
+    {
+     "path": "AIZH.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/AIZH.big",
+     "size": 2351895
+    },
+    {
+     "path": "Data/Cursors/SCCAttackMove.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCAttackMove.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCAttackNew.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCAttackNew.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCAttackOOR.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCAttackOOR.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCbasicselectgreen.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCbasicselectgreen.ani",
+     "size": 13212
+    },
+    {
+     "path": "Data/Cursors/SCCCapture.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCCapture.ani",
+     "size": 9898
+    },
+    {
+     "path": "Data/Cursors/SCCExplosiveCharge.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCExplosiveCharge.ani",
+     "size": 82066
+    },
+    {
+     "path": "Data/Cursors/SCCForceAttackIR.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCForceAttackIR.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCForceAttackMove.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCForceAttackMove.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCForceAttackOOR.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCForceAttackOOR.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCForceMove.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCForceMove.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/scchammer.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/scchammer.ani",
+     "size": 7434
+    },
+    {
+     "path": "Data/Cursors/SCCHarvest.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCHarvest.ani",
+     "size": 39364
+    },
+    {
+     "path": "Data/Cursors/SCCManipulator.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCManipulator.ani",
+     "size": 26268
+    },
+    {
+     "path": "Data/Cursors/SCCMoveNew.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCMoveNew.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCNESWTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCNESWTD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCNoActionTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCNoActionTD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCNSTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCNSTD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCNWSETD.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCNWSETD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCPointerRed.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCPointerRed.ani",
+     "size": 3402
+    },
+    {
+     "path": "Data/Cursors/SCCPointerTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCPointerTD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCRallyPoint.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCRallyPoint.ani",
+     "size": 9898
+    },
+    {
+     "path": "Data/Cursors/SCCRepairTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCRepairTD.ani",
+     "size": 54152
+    },
+    {
+     "path": "Data/Cursors/SCCScrollNew.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollNew.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCScrollTD0.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollTD0.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollTD1.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollTD1.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollTD2.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollTD2.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollTD3.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollTD3.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollTD4.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollTD4.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollTD5.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollTD5.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollTD6.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollTD6.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollTD7.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCScrollTD7.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCTargetAbility.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCTargetAbility.ani",
+     "size": 16498
+    },
+    {
+     "path": "Data/Cursors/SCCTimedCharge.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCTimedCharge.ani",
+     "size": 19760
+    },
+    {
+     "path": "Data/Cursors/SCCWETD.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/SCCWETD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/sccwrench.ani",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Cursors/sccwrench.ani",
+     "size": 12938
+    },
+    {
+     "path": "Data/INI/GameData.ini",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/INI/GameData.ini",
+     "size": 23931
+    },
+    {
+     "path": "Data/Movies/GDI_END.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/GDI_END.bik",
+     "size": 182848956
+    },
+    {
+     "path": "Data/Movies/GDISPECOPS01.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/GDISPECOPS01.bik",
+     "size": 20828764
+    },
+    {
+     "path": "Data/Movies/GDISPECOPS02.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/GDISPECOPS02.bik",
+     "size": 18879668
+    },
+    {
+     "path": "Data/Movies/GDISPECOPS03.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/GDISPECOPS03.bik",
+     "size": 9970012
+    },
+    {
+     "path": "Data/Movies/MS_GDI01.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI01.bik",
+     "size": 30190272
+    },
+    {
+     "path": "Data/Movies/MS_GDI02.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI02.bik",
+     "size": 61465704
+    },
+    {
+     "path": "Data/Movies/MS_GDI03.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI03.bik",
+     "size": 54841212
+    },
+    {
+     "path": "Data/Movies/MS_GDI04A.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI04A.bik",
+     "size": 109677636
+    },
+    {
+     "path": "Data/Movies/MS_GDI05.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI05.bik",
+     "size": 65059616
+    },
+    {
+     "path": "Data/Movies/MS_GDI06.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI06.bik",
+     "size": 32314456
+    },
+    {
+     "path": "Data/Movies/MS_GDI07.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI07.bik",
+     "size": 27290884
+    },
+    {
+     "path": "Data/Movies/MS_GDI08B.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI08B.bik",
+     "size": 136127676
+    },
+    {
+     "path": "Data/Movies/MS_GDI09.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI09.bik",
+     "size": 67430420
+    },
+    {
+     "path": "Data/Movies/MS_GDI10.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI10.bik",
+     "size": 93916300
+    },
+    {
+     "path": "Data/Movies/MS_GDI11.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI11.bik",
+     "size": 45402188
+    },
+    {
+     "path": "Data/Movies/MS_GDI12.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI12.bik",
+     "size": 63470948
+    },
+    {
+     "path": "Data/Movies/MS_GDI13.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI13.bik",
+     "size": 41941240
+    },
+    {
+     "path": "Data/Movies/MS_GDI14.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI14.bik",
+     "size": 23414048
+    },
+    {
+     "path": "Data/Movies/MS_GDI15.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_GDI15.bik",
+     "size": 70161708
+    },
+    {
+     "path": "Data/Movies/MS_NOD01.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD01.bik",
+     "size": 20203876
+    },
+    {
+     "path": "Data/Movies/MS_NOD02.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD02.bik",
+     "size": 42405808
+    },
+    {
+     "path": "Data/Movies/MS_NOD03.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD03.bik",
+     "size": 28385788
+    },
+    {
+     "path": "Data/Movies/MS_NOD04A.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD04A.bik",
+     "size": 21677048
+    },
+    {
+     "path": "Data/Movies/MS_NOD05.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD05.bik",
+     "size": 87622312
+    },
+    {
+     "path": "Data/Movies/MS_NOD06.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD06.bik",
+     "size": 33519356
+    },
+    {
+     "path": "Data/Movies/MS_NOD07A.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD07A.bik",
+     "size": 36609136
+    },
+    {
+     "path": "Data/Movies/MS_NOD08.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD08.bik",
+     "size": 58729492
+    },
+    {
+     "path": "Data/Movies/MS_NOD09.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD09.bik",
+     "size": 55460792
+    },
+    {
+     "path": "Data/Movies/MS_NOD10A.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD10A.bik",
+     "size": 119648484
+    },
+    {
+     "path": "Data/Movies/MS_NOD11.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD11.bik",
+     "size": 36045152
+    },
+    {
+     "path": "Data/Movies/MS_NOD12.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD12.bik",
+     "size": 59192732
+    },
+    {
+     "path": "Data/Movies/MS_NOD13.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/MS_NOD13.bik",
+     "size": 25034080
+    },
+    {
+     "path": "Data/Movies/NOD_END.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/NOD_END.bik",
+     "size": 213902356
+    },
+    {
+     "path": "Data/Movies/NODSPECOPS01.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/NODSPECOPS01.bik",
+     "size": 16539748
+    },
+    {
+     "path": "Data/Movies/NODSPECOPS02.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/NODSPECOPS02.bik",
+     "size": 14918624
+    },
+    {
+     "path": "Data/Movies/NODSPECOPS03.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/NODSPECOPS03.bik",
+     "size": 12973780
+    },
+    {
+     "path": "Data/Movies/PATSUX.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/PATSUX.bik",
+     "size": 7819868
+    },
+    {
+     "path": "Data/Movies/WW_LOGO.bik",
+     "url": "https://gen.insave.ovh/tbredux/redux/Data/Movies/WW_LOGO.bik",
+     "size": 12639896
+    },
+    {
+     "path": "RussellSquare.ttf",
+     "url": "https://gen.insave.ovh/tbredux/redux/RussellSquare.ttf",
+     "size": 42448
+    },
+    {
+     "path": "Shaders2ZH.big",
+     "url": "https://gen.insave.ovh/tbredux/redux/Shaders2ZH.big",
+     "size": 526872
+    }
+   ],
+   "addons": [
+    {
+     "id": "tdr-music-64",
+     "name": "C&C 64 Music Remixes",
+     "version": "1.3",
+     "badge": "Add-on • Untested",
+     "description": "C&C 64 music for Tiberian Dawn Redux. Needs the base mod. Untested on Android yet.",
+     "descriptionAr": "موسيقى C&C 64 لتيبيريان داون ريدوكس. يحتاج المود الأساسي. غير مختبر على أندرويد بعد.",
+     "folder": "C&C 64 Music Remixes",
+     "archiveUrl": "https://gen.insave.ovh/tbredux/TDR2CNC64MusicConversion.zip",
+     "archiveSize": 121486797
+    },
+    {
+     "id": "tdr-music-remixes",
+     "name": "Tiberian Dawn Redux Soundtrack Remixes",
+     "version": "1.05",
+     "badge": "Add-on • Untested",
+     "description": "Remix music for Tiberian Dawn Redux. Needs the base mod. Untested on Android yet.",
+     "descriptionAr": "موسيقى ريمكس لتيبيريان داون ريدوكس. يحتاج المود الأساسي. غير مختبر على أندرويد بعد.",
+     "folder": "Tiberian Dawn Redux Soundtrack Remixes",
+     "archiveUrl": "https://gen.insave.ovh/tbredux/CCTiberianDawnReduxSoundtrackRemixes.zip",
+     "archiveSize": 65113899
+    },
+    {
+     "id": "tdr-music-ts",
+     "name": "C&C 2 Tiberian Sun Music Mod",
+     "version": "1.2",
+     "badge": "Add-on • Untested",
+     "description": "Tiberian Sun music for Tiberian Dawn Redux. Needs the base mod. Untested on Android yet.",
+     "descriptionAr": "موسيقى تيبيريان صن لتيبيريان داون ريدوكس. يحتاج المود الأساسي. غير مختبر على أندرويد بعد.",
+     "folder": "C&C 2 Tiberian Sun Music Mod",
+     "archiveUrl": "https://gen.insave.ovh/tbredux/CC2TSMUSIC.zip",
+     "archiveSize": 239991058
+    },
+    {
+     "id": "tdr-music-tw",
+     "name": "C&C 3 Tiberium Wars Music Mod",
+     "version": "1.2",
+     "badge": "Add-on • Untested",
+     "description": "Tiberium Wars music for Tiberian Dawn Redux. Needs the base mod. Untested on Android yet.",
+     "descriptionAr": "موسيقى تيبيريوم وورز لتيبيريان داون ريدوكس. يحتاج المود الأساسي. غير مختبر على أندرويد بعد.",
+     "folder": "C&C 3 Tiberium Wars Music Mod",
+     "archiveUrl": "https://gen.insave.ovh/tbredux/CC3TWMUSIC.zip",
+     "archiveSize": 110376448
+    },
+    {
+     "id": "tdr-voice-tw",
+     "name": "Tiberian Dawn To Tiberium Wars Voice Mod",
+     "version": "1.04",
+     "badge": "Add-on • Untested",
+     "description": "Tiberium Wars voices for Tiberian Dawn Redux. Needs the base mod. Untested on Android yet.",
+     "descriptionAr": "أصوات تيبيريوم وورز لتيبيريان داون ريدوكس. يحتاج المود الأساسي. غير مختبر على أندرويد بعد.",
+     "folder": "Tiberian Dawn To Tiberium Wars Voice Mod",
+     "archiveUrl": "https://gen.insave.ovh/tbredux/TDR2TWVoiceMod.zip",
+     "archiveSize": 154874135
+    }
+   ]
+  },
+  {
+   "id": "project-raptor",
+   "name": "Project Raptor",
+   "version": "V10 Alpha 0.3",
+   "badge": "Total conversion • Untested",
+   "description": "New models, units, generals and powers for Zero Hour. Untested on Android yet.",
+   "descriptionAr": "موديلات ووحدات وجنرالات وقوى جديدة لزيرو آور. غير مختبر على أندرويد بعد.",
+   "folder": "Project Raptor",
+   "size": 305876880,
+   "files": [
+    {
+     "path": "0ProjectRaptorV7_Art.big",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/0ProjectRaptorV7_Art.big",
+     "size": 154813539
+    },
+    {
+     "path": "0ProjectRaptorV7_Audio.big",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/0ProjectRaptorV7_Audio.big",
+     "size": 53447314
+    },
+    {
+     "path": "0ProjectRaptorV7_Data.big",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/0ProjectRaptorV7_Data.big",
+     "size": 37103606
+    },
+    {
+     "path": "0ProjectRaptorV7_Maps.big",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/0ProjectRaptorV7_Maps.big",
+     "size": 27313187
+    },
+    {
+     "path": "0ProjectRaptorV7_Window.big",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/0ProjectRaptorV7_Window.big",
+     "size": 331141
+    },
+    {
+     "path": "Data/Movies/NLS_Intro_2018.bik",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/Data/Movies/NLS_Intro_2018.bik",
+     "size": 541056
+    },
+    {
+     "path": "Data/Movies/Project_RaptorIntro.bik",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/Data/Movies/Project_RaptorIntro.bik",
+     "size": 29763392
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/Data/Scripts/MultiplayerScripts.scb",
+     "size": 14519
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/Data/Scripts/Scripts.ini",
+     "size": 68743
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/projectraptor/Mod/Data/Scripts/SkirmishScripts.scb",
+     "size": 2480383
+    }
+   ]
+  },
+  {
+   "id": "generals-version-2",
+   "name": "C&C Generals Version 2.0",
+   "version": "1.10 GenLauncherFix 4",
+   "badge": "Total conversion • Untested",
+   "description": "Remade Zero Hour with new graphics, campaigns and balance. Untested on Android yet.",
+   "descriptionAr": "زيرو آور بشكل جديد مع رسوميات ومهمات وتوازن جديد. غير مختبر على أندرويد بعد.",
+   "folder": "Generals Version 2.0",
+   "size": 562809294,
+   "files": [
+    {
+     "path": "00_GZHv2_Art.gib",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/00_GZHv2_Art.gib",
+     "size": 285476114
+    },
+    {
+     "path": "00_GZHv2_INI.gib",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/00_GZHv2_INI.gib",
+     "size": 8097223
+    },
+    {
+     "path": "00_GZHv2_Maps.gib",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/00_GZHv2_Maps.gib",
+     "size": 51465904
+    },
+    {
+     "path": "00_GZHv2_Shaders.gib",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/00_GZHv2_Shaders.gib",
+     "size": 67
+    },
+    {
+     "path": "AIZH.big",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/AIZH.big",
+     "size": 2351895
+    },
+    {
+     "path": "config.ini",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/config.ini",
+     "size": 2335
+    },
+    {
+     "path": "Data/Movies/VChina01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VChina01_Final_00s.bik",
+     "size": 9385824
+    },
+    {
+     "path": "Data/Movies/VChina02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VChina02_Final_00s.bik",
+     "size": 9326780
+    },
+    {
+     "path": "Data/Movies/VChina03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VChina03_Final_00s.bik",
+     "size": 9423856
+    },
+    {
+     "path": "Data/Movies/VChina04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VChina04_Final_00s.bik",
+     "size": 9252108
+    },
+    {
+     "path": "Data/Movies/VChina05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VChina05_Final_00s.bik",
+     "size": 9340344
+    },
+    {
+     "path": "Data/Movies/VChina06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VChina06_Final_00s.bik",
+     "size": 9410752
+    },
+    {
+     "path": "Data/Movies/VChina07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VChina07_Final_00s.bik",
+     "size": 9431248
+    },
+    {
+     "path": "Data/Movies/VGLA01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VGLA01_Final_00s.bik",
+     "size": 9348708
+    },
+    {
+     "path": "Data/Movies/VGLA02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VGLA02_Final_00s.bik",
+     "size": 9368224
+    },
+    {
+     "path": "Data/Movies/VGLA03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VGLA03_Final_00s.bik",
+     "size": 9298388
+    },
+    {
+     "path": "Data/Movies/VGLA04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VGLA04_Final_00s.bik",
+     "size": 9403124
+    },
+    {
+     "path": "Data/Movies/VGLA05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VGLA05_Final_00s.bik",
+     "size": 9394608
+    },
+    {
+     "path": "Data/Movies/VGLA06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VGLA06_Final_00s.bik",
+     "size": 9275348
+    },
+    {
+     "path": "Data/Movies/VGLA07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VGLA07_Final_00s.bik",
+     "size": 9245524
+    },
+    {
+     "path": "Data/Movies/VGLA08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VGLA08_Final_00s.bik",
+     "size": 9387648
+    },
+    {
+     "path": "Data/Movies/VTraining_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VTraining_Final_00s.bik",
+     "size": 9419992
+    },
+    {
+     "path": "Data/Movies/VUSA01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VUSA01_Final_00s.bik",
+     "size": 9356372
+    },
+    {
+     "path": "Data/Movies/VUSA02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VUSA02_Final_00s.bik",
+     "size": 9377604
+    },
+    {
+     "path": "Data/Movies/VUSA03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VUSA03_Final_00s.bik",
+     "size": 9270788
+    },
+    {
+     "path": "Data/Movies/VUSA04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VUSA04_Final_00s.bik",
+     "size": 9330268
+    },
+    {
+     "path": "Data/Movies/VUSA06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VUSA06_Final_00s.bik",
+     "size": 9161244
+    },
+    {
+     "path": "Data/Movies/VUSA07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VUSA07_Final_00s.bik",
+     "size": 9359080
+    },
+    {
+     "path": "Data/Movies/VUSA08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Data/Movies/VUSA08_Final_00s.bik",
+     "size": 9321052
+    },
+    {
+     "path": "Shaders2ZH.big",
+     "url": "https://gen.insave.ovh/tbredux/genszhv20/Shaders2ZH.big",
+     "size": 526872
+    }
+   ]
+  },
+  {
+   "id": "power-play",
+   "name": "C&C Power Play",
+   "version": "1.7.3",
+   "badge": "Total conversion • Untested",
+   "description": "Build your own army with many special units and abilities. Untested on Android yet.",
+   "descriptionAr": "ابنِ جيشك الخاص مع وحدات وقدرات خاصة كثيرة. غير مختبر على أندرويد بعد.",
+   "folder": "C&C Power Play",
+   "size": 654637044,
+   "files": [
+    {
+     "path": "!!!!!PowerPlayArt.big",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/%21%21%21%21%21PowerPlayArt.big",
+     "size": 102275189
+    },
+    {
+     "path": "!!!!!PowerPlayData.big",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/%21%21%21%21%21PowerPlayData.big",
+     "size": 203039694
+    },
+    {
+     "path": "!!!!!PowerPlayWindow.big",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/%21%21%21%21%21PowerPlayWindow.big",
+     "size": 6414077
+    },
+    {
+     "path": "00_GZHv2_Art.gib",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/00_GZHv2_Art.gib",
+     "size": 274752305
+    },
+    {
+     "path": "00_GZHv2_INI.gib",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/00_GZHv2_INI.gib",
+     "size": 7581096
+    },
+    {
+     "path": "00_GZHv2_Maps.gib",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/00_GZHv2_Maps.gib",
+     "size": 51175244
+    },
+    {
+     "path": "00_GZHv2_Shaders.gib",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/00_GZHv2_Shaders.gib",
+     "size": 5996714
+    },
+    {
+     "path": "AIZH.gib",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/AIZH.gib",
+     "size": 2351895
+    },
+    {
+     "path": "config.ini",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/config.ini",
+     "size": 2333
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/Data/Scripts/MultiplayerScripts.scb",
+     "size": 96368
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/Data/Scripts/Scripts.ini",
+     "size": 68743
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/Data/Scripts/SkirmishScripts.scb",
+     "size": 356514
+    },
+    {
+     "path": "Shaders2ZH.gib",
+     "url": "https://gen.insave.ovh/cncpowerplay/modfiles/Shaders2ZH.gib",
+     "size": 526872
+    }
+   ]
+  },
+  {
+   "id": "revolution-project",
+   "name": "Revolution Project",
+   "version": "3.06",
+   "badge": "Total conversion • Untested",
+   "description": "Generals 2 style armies and graphics. Very big download, needs strong phone. Untested on Android yet.",
+   "descriptionAr": "جيوش ورسوميات بأسلوب جنرالز 2. تحميل كبير جداً ويحتاج هاتفاً قوياً. غير مختبر على أندرويد بعد.",
+   "folder": "Revolution Project",
+   "size": 4689072592,
+   "files": [
+    {
+     "path": "0RData.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RData.big",
+     "size": 29849388
+    },
+    {
+     "path": "0REnglish.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0REnglish.big",
+     "size": 247738228
+    },
+    {
+     "path": "0RINI.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RINI.big",
+     "size": 41018946
+    },
+    {
+     "path": "0RMaps.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RMaps.big",
+     "size": 36791743
+    },
+    {
+     "path": "0RSounds.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RSounds.big",
+     "size": 345284516
+    },
+    {
+     "path": "0RSpeech.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RSpeech.big",
+     "size": 179343410
+    },
+    {
+     "path": "0RTerrarin.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTerrarin.big",
+     "size": 82663615
+    },
+    {
+     "path": "0RTexChi.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexChi.big",
+     "size": 90025766
+    },
+    {
+     "path": "0RTexEEA.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexEEA.big",
+     "size": 178258732
+    },
+    {
+     "path": "0RTexEU.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexEU.big",
+     "size": 159307403
+    },
+    {
+     "path": "0RTexGLA.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexGLA.big",
+     "size": 88853837
+    },
+    {
+     "path": "0RTexOth1.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexOth1.big",
+     "size": 275108222
+    },
+    {
+     "path": "0RTexOth2.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexOth2.big",
+     "size": 247877813
+    },
+    {
+     "path": "0RTexOth3.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexOth3.big",
+     "size": 246638171
+    },
+    {
+     "path": "0RTexRU.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexRU.big",
+     "size": 110684893
+    },
+    {
+     "path": "0RTextENG3.04.gib",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTextENG3.04.gib",
+     "size": 1230013
+    },
+    {
+     "path": "0RTexUSA.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTexUSA.big",
+     "size": 262056897
+    },
+    {
+     "path": "0RTracks.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RTracks.big",
+     "size": 321663387
+    },
+    {
+     "path": "0RW3DChi.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RW3DChi.big",
+     "size": 94550160
+    },
+    {
+     "path": "0RW3DEEA.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RW3DEEA.big",
+     "size": 305767684
+    },
+    {
+     "path": "0RW3DEU.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RW3DEU.big",
+     "size": 313468577
+    },
+    {
+     "path": "0RW3DGLA.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RW3DGLA.big",
+     "size": 318644812
+    },
+    {
+     "path": "0RW3DOth.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RW3DOth.big",
+     "size": 109972132
+    },
+    {
+     "path": "0RW3DRU.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RW3DRU.big",
+     "size": 162831869
+    },
+    {
+     "path": "0RW3DUSA.big",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RW3DUSA.big",
+     "size": 436110557
+    },
+    {
+     "path": "0RWindows.gib",
+     "url": "https://gen.insave.ovh/revolutionproject/modfiles/0RWindows.gib",
+     "size": 3331821
+    }
+   ]
+  },
+  {
+   "id": "giant-robot-edition",
+   "name": "Giant Robot Edition",
+   "version": "1.002",
+   "badge": "Total conversion • Untested",
+   "description": "Giant robots and crazy units for Zero Hour. Untested on Android yet.",
+   "descriptionAr": "روبوتات عملاقة ووحدات مجنونة لزيرو آور. غير مختبر على أندرويد بعد.",
+   "folder": "Giant Robot Edition",
+   "archiveUrl": "https://gen.insave.ovh/giantrobotsmod/GREV1002.zip",
+   "archiveSize": 211647919
+  },
+  {
+   "id": "red-alert-redux",
+   "name": "C&C Red Alert Redux",
+   "version": "1.05 GenLauncherFix 7.1",
+   "badge": "Total conversion • Untested",
+   "description": "Classic Red Alert armies, Allies and Soviets, in Zero Hour. Untested on Android yet.",
+   "descriptionAr": "جيوش ريد أليرت الكلاسيكية، الحلفاء والسوفيت، في زيرو آور. غير مختبر على أندرويد بعد.",
+   "folder": "Red Alert Redux",
+   "size": 1437066328,
+   "files": [
+    {
+     "path": "00_CCRARDXAI.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXAI.big",
+     "size": 4244668
+    },
+    {
+     "path": "00_CCRARDXART.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXART.big",
+     "size": 532592097
+    },
+    {
+     "path": "00_CCRARDXAUDIO.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXAUDIO.big",
+     "size": 432549452
+    },
+    {
+     "path": "00_CCRARDXINI.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXINI.big",
+     "size": 15724601
+    },
+    {
+     "path": "00_CCRARDXLANGUAGE.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXLANGUAGE.big",
+     "size": 22960141
+    },
+    {
+     "path": "00_CCRARDXMAPS.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXMAPS.big",
+     "size": 45013938
+    },
+    {
+     "path": "00_CCRARDXSHADERS.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXSHADERS.big",
+     "size": 67
+    },
+    {
+     "path": "00_CCRARDXSHADERS2.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXSHADERS2.big",
+     "size": 67
+    },
+    {
+     "path": "00_CCRARDXTERRAIN.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXTERRAIN.big",
+     "size": 112587455
+    },
+    {
+     "path": "00_CCRARDXWINDOW.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/00_CCRARDXWINDOW.big",
+     "size": 8525632
+    },
+    {
+     "path": "AIZH.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/AIZH.big",
+     "size": 2351895
+    },
+    {
+     "path": "Data/Cursors/SCCAttackMove.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCAttackMove.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCAttackNew.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCAttackNew.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCAttackOOR.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCAttackOOR.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCbasicselectgreen.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCbasicselectgreen.ani",
+     "size": 13212
+    },
+    {
+     "path": "Data/Cursors/SCCCapture.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCCapture.ani",
+     "size": 9898
+    },
+    {
+     "path": "Data/Cursors/SCCExplosiveCharge.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCExplosiveCharge.ani",
+     "size": 82066
+    },
+    {
+     "path": "Data/Cursors/SCCForceAttackIR.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCForceAttackIR.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCForceAttackMove.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCForceAttackMove.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCForceAttackOOR.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCForceAttackOOR.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCForceMove.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCForceMove.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/scchammer.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/scchammer.ani",
+     "size": 7434
+    },
+    {
+     "path": "Data/Cursors/SCCHarvest.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCHarvest.ani",
+     "size": 39364
+    },
+    {
+     "path": "Data/Cursors/SCCManipulator.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCManipulator.ani",
+     "size": 26268
+    },
+    {
+     "path": "Data/Cursors/SCCMoveNew.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCMoveNew.ani",
+     "size": 19784
+    },
+    {
+     "path": "Data/Cursors/SCCNESWTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCNESWTD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCNoActionRA.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCNoActionRA.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCNSTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCNSTD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCNWSETD.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCNWSETD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCPointerRA.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCPointerRA.ani",
+     "size": 3402
+    },
+    {
+     "path": "Data/Cursors/SCCPointerRed.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCPointerRed.ani",
+     "size": 3402
+    },
+    {
+     "path": "Data/Cursors/SCCPointerTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCPointerTD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCRallyPoint.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCRallyPoint.ani",
+     "size": 9898
+    },
+    {
+     "path": "Data/Cursors/SCCRepairTD.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCRepairTD.ani",
+     "size": 54152
+    },
+    {
+     "path": "Data/Cursors/SCCScrollNew.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollNew.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/SCCScrollRA0.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollRA0.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollRA1.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollRA1.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollRA2.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollRA2.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollRA3.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollRA3.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollRA4.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollRA4.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollRA5.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollRA5.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollRA6.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollRA6.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCScrollRA7.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCScrollRA7.ani",
+     "size": 4362
+    },
+    {
+     "path": "Data/Cursors/SCCTargetAbility.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCTargetAbility.ani",
+     "size": 16498
+    },
+    {
+     "path": "Data/Cursors/SCCTimedCharge.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCTimedCharge.ani",
+     "size": 19760
+    },
+    {
+     "path": "Data/Cursors/SCCWETD.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/SCCWETD.ani",
+     "size": 3338
+    },
+    {
+     "path": "Data/Cursors/sccwrench.ani",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Cursors/sccwrench.ani",
+     "size": 12938
+    },
+    {
+     "path": "Data/INI/GameData.ini",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/INI/GameData.ini",
+     "size": 24373
+    },
+    {
+     "path": "Data/Movies/ALYSPECOPS01.bik",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Movies/ALYSPECOPS01.bik",
+     "size": 14530420
+    },
+    {
+     "path": "Data/Movies/ALYSPECOPS02.bik",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Movies/ALYSPECOPS02.bik",
+     "size": 11330652
+    },
+    {
+     "path": "Data/Movies/Intro.bik",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Movies/Intro.bik",
+     "size": 45021300
+    },
+    {
+     "path": "Data/Movies/MS_ALY01.bik",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Movies/MS_ALY01.bik",
+     "size": 54128324
+    },
+    {
+     "path": "Data/Movies/MS_SOV01.bik",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Movies/MS_SOV01.bik",
+     "size": 102046580
+    },
+    {
+     "path": "Data/Movies/SOVSPECOPS01.bik",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Movies/SOVSPECOPS01.bik",
+     "size": 14461792
+    },
+    {
+     "path": "Data/Movies/SOVSPECOPS02.bik",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Data/Movies/SOVSPECOPS02.bik",
+     "size": 17888728
+    },
+    {
+     "path": "RussellSquare.ttf",
+     "url": "https://gen.insave.ovh/tbredux/raredux/RussellSquare.ttf",
+     "size": 42448
+    },
+    {
+     "path": "Shaders2ZH.big",
+     "url": "https://gen.insave.ovh/tbredux/raredux/Shaders2ZH.big",
+     "size": 526872
+    }
+   ],
+   "addons": [
+    {
+     "id": "rar-camo",
+     "name": "Red Alert Realistic Camo Colors",
+     "version": "1.09",
+     "badge": "Add-on • Untested",
+     "description": "Realistic camo team colors for Red Alert Redux. Needs the base mod. Untested on Android yet.",
+     "descriptionAr": "ألوان فرق عسكرية واقعية لريد أليرت ريدوكس. يحتاج المود الأساسي. غير مختبر على أندرويد بعد.",
+     "folder": "Red Alert Realistic Camo Colors",
+     "archiveUrl": "https://gen.insave.ovh/tbredux/TWColorMod.zip",
+     "archiveSize": 5334666
+    },
+    {
+     "id": "rar-classic-skins",
+     "name": "Red Alert Classic Skin Mod",
+     "version": "1.16",
+     "badge": "Add-on • Untested",
+     "description": "Classic skins for Red Alert Redux. Needs the base mod. Untested on Android yet.",
+     "descriptionAr": "مظاهر كلاسيكية لريد أليرت ريدوكس. يحتاج المود الأساسي. غير مختبر على أندرويد بعد.",
+     "folder": "Red Alert Classic Skin Mod",
+     "archiveUrl": "https://gen.insave.ovh/tbredux/RARDX_ClassicHCSkins.zip",
+     "archiveSize": 11295719
+    }
+   ]
+  },
+  {
+   "id": "progen",
+   "name": "ProGen 2.6 Directors Cut",
+   "version": "2.6",
+   "badge": "Total conversion • Untested",
+   "description": "New generals and units, classic famous mod. Untested on Android yet.",
+   "descriptionAr": "جنرالات ووحدات جديدة، مود مشهور قديم. غير مختبر على أندرويد بعد.",
+   "folder": "ProGen",
+   "size": 269517249,
+   "files": [
+    {
+     "path": "!ProGen26_Art.big",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/%21ProGen26_Art.big",
+     "size": 22101508
+    },
+    {
+     "path": "!ProGen26_Data.big",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/%21ProGen26_Data.big",
+     "size": 29127507
+    },
+    {
+     "path": "!ProGen26_English.big",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/%21ProGen26_English.big",
+     "size": 20517
+    },
+    {
+     "path": "!ProGen26_Maps.big",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/%21ProGen26_Maps.big",
+     "size": 19001662
+    },
+    {
+     "path": "!ProGen26_Scripts.big",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/%21ProGen26_Scripts.big",
+     "size": 2616211
+    },
+    {
+     "path": "!ProGen26_Window.big",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/%21ProGen26_Window.big",
+     "size": 2668056
+    },
+    {
+     "path": "Data/English/Movies/China01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China01_Final_00s.bik",
+     "size": 4901708
+    },
+    {
+     "path": "Data/English/Movies/China02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China02_Final_00s.bik",
+     "size": 4875796
+    },
+    {
+     "path": "Data/English/Movies/China03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China03_Final_00s.bik",
+     "size": 4921120
+    },
+    {
+     "path": "Data/English/Movies/China04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China04_Final_00s.bik",
+     "size": 4904936
+    },
+    {
+     "path": "Data/English/Movies/China05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China05_Final_00s.bik",
+     "size": 4877468
+    },
+    {
+     "path": "Data/English/Movies/China06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China06_Final_00s.bik",
+     "size": 4894924
+    },
+    {
+     "path": "Data/English/Movies/China07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China07_Final_00s.bik",
+     "size": 4906516
+    },
+    {
+     "path": "Data/English/Movies/China08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China08_Final_00s.bik",
+     "size": 4907056
+    },
+    {
+     "path": "Data/English/Movies/China09_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China09_Final_00s.bik",
+     "size": 4823540
+    },
+    {
+     "path": "Data/English/Movies/China10_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China10_Final_00s.bik",
+     "size": 4752012
+    },
+    {
+     "path": "Data/English/Movies/China11_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China11_Final_00s.bik",
+     "size": 4750532
+    },
+    {
+     "path": "Data/English/Movies/China12_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China12_Final_00s.bik",
+     "size": 4836288
+    },
+    {
+     "path": "Data/English/Movies/China13_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/China13_Final_00s.bik",
+     "size": 4866904
+    },
+    {
+     "path": "Data/English/Movies/Comp_AirGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/Comp_AirGen_inv_000.bik",
+     "size": 346556
+    },
+    {
+     "path": "Data/English/Movies/Comp_BossGLA_000.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/Comp_BossGLA_000.bik",
+     "size": 334808
+    },
+    {
+     "path": "Data/English/Movies/Comp_BossGLA_inv_000.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/Comp_BossGLA_inv_000.bik",
+     "size": 334356
+    },
+    {
+     "path": "Data/English/Movies/Comp_BossUSA_000.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/Comp_BossUSA_000.bik",
+     "size": 346552
+    },
+    {
+     "path": "Data/English/Movies/Comp_BossUSA_inv_000.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/Comp_BossUSA_inv_000.bik",
+     "size": 346516
+    },
+    {
+     "path": "Data/English/Movies/Comp_LaserGen_inv_000.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/Comp_LaserGen_inv_000.bik",
+     "size": 346744
+    },
+    {
+     "path": "Data/English/Movies/GLA01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA01_Final_00s.bik",
+     "size": 5054816
+    },
+    {
+     "path": "Data/English/Movies/GLA02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA02_Final_00s.bik",
+     "size": 4978060
+    },
+    {
+     "path": "Data/English/Movies/GLA03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA03_Final_00s.bik",
+     "size": 4937416
+    },
+    {
+     "path": "Data/English/Movies/GLA04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA04_Final_00s.bik",
+     "size": 4913688
+    },
+    {
+     "path": "Data/English/Movies/GLA05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA05_Final_00s.bik",
+     "size": 4909652
+    },
+    {
+     "path": "Data/English/Movies/GLA06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA06_Final_00s.bik",
+     "size": 4858888
+    },
+    {
+     "path": "Data/English/Movies/GLA07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA07_Final_00s.bik",
+     "size": 4942904
+    },
+    {
+     "path": "Data/English/Movies/GLA08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA08_Final_00s.bik",
+     "size": 4969140
+    },
+    {
+     "path": "Data/English/Movies/GLA09_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA09_Final_00s.bik",
+     "size": 4959872
+    },
+    {
+     "path": "Data/English/Movies/GLA10_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA10_Final_00s.bik",
+     "size": 4924116
+    },
+    {
+     "path": "Data/English/Movies/GLA11_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA11_Final_00s.bik",
+     "size": 5065868
+    },
+    {
+     "path": "Data/English/Movies/GLA12_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA12_Final_00s.bik",
+     "size": 5018820
+    },
+    {
+     "path": "Data/English/Movies/GLA13_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/GLA13_Final_00s.bik",
+     "size": 4852956
+    },
+    {
+     "path": "Data/English/Movies/USA01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA01_Final_00s.bik",
+     "size": 5002512
+    },
+    {
+     "path": "Data/English/Movies/USA02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA02_Final_00s.bik",
+     "size": 4956232
+    },
+    {
+     "path": "Data/English/Movies/USA03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA03_Final_00s.bik",
+     "size": 4987944
+    },
+    {
+     "path": "Data/English/Movies/USA04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA04_Final_00s.bik",
+     "size": 4986060
+    },
+    {
+     "path": "Data/English/Movies/USA05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA05_Final_00s.bik",
+     "size": 4927764
+    },
+    {
+     "path": "Data/English/Movies/USA06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA06_Final_00s.bik",
+     "size": 4969244
+    },
+    {
+     "path": "Data/English/Movies/USA07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA07_Final_00s.bik",
+     "size": 4956320
+    },
+    {
+     "path": "Data/English/Movies/USA08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA08_Final_00s.bik",
+     "size": 4966256
+    },
+    {
+     "path": "Data/English/Movies/USA09_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA09_Final_00s.bik",
+     "size": 4831220
+    },
+    {
+     "path": "Data/English/Movies/USA10_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA10_Final_00s.bik",
+     "size": 4915072
+    },
+    {
+     "path": "Data/English/Movies/USA11_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA11_Final_00s.bik",
+     "size": 4904644
+    },
+    {
+     "path": "Data/English/Movies/USA12_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA12_Final_00s.bik",
+     "size": 4974512
+    },
+    {
+     "path": "Data/English/Movies/USA13_Final_00s.bik",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/Data/English/Movies/USA13_Final_00s.bik",
+     "size": 4901396
+    },
+    {
+     "path": "PLCC____.TTF",
+     "url": "https://gen.insave.ovh/zhreborn/progen26/PLCC____.TTF",
+     "size": 42084
+    }
+   ]
+  },
+  {
+   "id": "forgenerals",
+   "name": "forGenerals",
+   "version": "1.0.18.04",
+   "badge": "Total conversion • Untested",
+   "description": "Balance, new units and better gameplay for Zero Hour. Big download. Untested on Android yet.",
+   "descriptionAr": "توازن ووحدات جديدة وأسلوب لعب أفضل لزيرو آور. تحميل كبير. غير مختبر على أندرويد بعد.",
+   "folder": "forGenerals",
+   "size": 1514815418,
+   "files": [
+    {
+     "path": "0forGeneralsArt.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/0forGeneralsArt.big",
+     "size": 585103041
+    },
+    {
+     "path": "0forGeneralsAudio.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/0forGeneralsAudio.big",
+     "size": 90010541
+    },
+    {
+     "path": "0forGeneralsEnglish.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/0forGeneralsEnglish.big",
+     "size": 408804099
+    },
+    {
+     "path": "0forGeneralsHDCB.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/0forGeneralsHDCB.big",
+     "size": 58
+    },
+    {
+     "path": "0forGeneralsINI.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/0forGeneralsINI.big",
+     "size": 31609661
+    },
+    {
+     "path": "0forGeneralsMaps.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/0forGeneralsMaps.big",
+     "size": 67136804
+    },
+    {
+     "path": "0forGeneralsShaders.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/0forGeneralsShaders.big",
+     "size": 2140
+    },
+    {
+     "path": "0forGeneralsWindow.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/0forGeneralsWindow.big",
+     "size": 2850169
+    },
+    {
+     "path": "Data/generals.str",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/generals.str",
+     "size": 632384
+    },
+    {
+     "path": "Data/Movies/China01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/China01_Final_00s.bik",
+     "size": 9462664
+    },
+    {
+     "path": "Data/Movies/China02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/China02_Final_00s.bik",
+     "size": 9416184
+    },
+    {
+     "path": "Data/Movies/China03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/China03_Final_00s.bik",
+     "size": 9466800
+    },
+    {
+     "path": "Data/Movies/China04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/China04_Final_00s.bik",
+     "size": 9304904
+    },
+    {
+     "path": "Data/Movies/China05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/China05_Final_00s.bik",
+     "size": 9434164
+    },
+    {
+     "path": "Data/Movies/China06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/China06_Final_00s.bik",
+     "size": 9484312
+    },
+    {
+     "path": "Data/Movies/China07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/China07_Final_00s.bik",
+     "size": 9480224
+    },
+    {
+     "path": "Data/Movies/CHINA_end.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/CHINA_end.bik",
+     "size": 21096880
+    },
+    {
+     "path": "Data/Movies/CHINA_end640.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/CHINA_end640.bik",
+     "size": 16030972
+    },
+    {
+     "path": "Data/Movies/GC_Background.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GC_Background.bik",
+     "size": 149700
+    },
+    {
+     "path": "Data/Movies/GLA01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA01_Final_00s.bik",
+     "size": 9380716
+    },
+    {
+     "path": "Data/Movies/GLA02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA02_Final_00s.bik",
+     "size": 9434596
+    },
+    {
+     "path": "Data/Movies/GLA03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA03_Final_00s.bik",
+     "size": 9366612
+    },
+    {
+     "path": "Data/Movies/GLA04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA04_Final_00s.bik",
+     "size": 9479028
+    },
+    {
+     "path": "Data/Movies/GLA05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA05_Final_00s.bik",
+     "size": 9476400
+    },
+    {
+     "path": "Data/Movies/GLA06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA06_Final_00s.bik",
+     "size": 9380596
+    },
+    {
+     "path": "Data/Movies/GLA07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA07_Final_00s.bik",
+     "size": 9314264
+    },
+    {
+     "path": "Data/Movies/GLA08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA08_Final_00s.bik",
+     "size": 9454488
+    },
+    {
+     "path": "Data/Movies/GLA_end.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA_end.bik",
+     "size": 18464604
+    },
+    {
+     "path": "Data/Movies/GLA_end640.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/GLA_end640.bik",
+     "size": 14030116
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenVladimirLeft.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/PortraitRuGenVladimirLeft.bik",
+     "size": 351844
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenVladimirRight.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/PortraitRuGenVladimirRight.bik",
+     "size": 352608
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenYuriLeft.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/PortraitRuGenYuriLeft.bik",
+     "size": 351604
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenYuriRight.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/PortraitRuGenYuriRight.bik",
+     "size": 351928
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenZofiaLeft.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/PortraitRuGenZofiaLeft.bik",
+     "size": 352368
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenZofiaRight.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/PortraitRuGenZofiaRight.bik",
+     "size": 353100
+    },
+    {
+     "path": "Data/Movies/RuGenLeft.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/RuGenLeft.bik",
+     "size": 346356
+    },
+    {
+     "path": "Data/Movies/RuGenRight.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/RuGenRight.bik",
+     "size": 347156
+    },
+    {
+     "path": "Data/Movies/Training_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/Training_Final_00s.bik",
+     "size": 9497308
+    },
+    {
+     "path": "Data/Movies/USA01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA01_Final_00s.bik",
+     "size": 9440016
+    },
+    {
+     "path": "Data/Movies/USA02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA02_Final_00s.bik",
+     "size": 9484920
+    },
+    {
+     "path": "Data/Movies/USA03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA03_Final_00s.bik",
+     "size": 9358748
+    },
+    {
+     "path": "Data/Movies/USA04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA04_Final_00s.bik",
+     "size": 9416664
+    },
+    {
+     "path": "Data/Movies/USA06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA06_Final_00s.bik",
+     "size": 9258892
+    },
+    {
+     "path": "Data/Movies/USA07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA07_Final_00s.bik",
+     "size": 9466124
+    },
+    {
+     "path": "Data/Movies/USA08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA08_Final_00s.bik",
+     "size": 9420052
+    },
+    {
+     "path": "Data/Movies/USA_end.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA_end.bik",
+     "size": 20857148
+    },
+    {
+     "path": "Data/Movies/USA_end640.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/USA_end640.bik",
+     "size": 15464260
+    },
+    {
+     "path": "Data/Movies/VS_small.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Movies/VS_small.bik",
+     "size": 310128
+    },
+    {
+     "path": "Data/Scripts/camera scriptS/0MapCameraSet.scb",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Scripts/camera%20scriptS/0MapCameraSet.scb",
+     "size": 5250
+    },
+    {
+     "path": "Data/Scripts/camera scriptS/NightGLight.jpg",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Scripts/camera%20scriptS/NightGLight.jpg",
+     "size": 75296
+    },
+    {
+     "path": "Data/Scripts/camera scriptS/Rain.scb",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Scripts/camera%20scriptS/Rain.scb",
+     "size": 2468
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Scripts/MultiplayerScripts.scb",
+     "size": 14841
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Scripts/Scripts.ini",
+     "size": 71029
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/forgenerals/forgenerals-individual-files/Data/Scripts/SkirmishScripts.scb",
+     "size": 2608189
+    }
+   ]
+  },
+  {
+   "id": "forgenerals-classic-scale",
+   "name": "forGenerals Classic Scale",
+   "version": "1.0.18.03",
+   "badge": "Total conversion • Untested",
+   "description": "forGenerals with classic unit size. Big download. Use only one forGenerals version. Untested on Android yet.",
+   "descriptionAr": "نسخة فور جنرالز بحجم وحدات كلاسيكي. تحميل كبير. استخدم نسخة واحدة فقط. غير مختبر على أندرويد بعد.",
+   "folder": "forGenerals Classic Scale",
+   "size": 1516450657,
+   "files": [
+    {
+     "path": "0forGeneralsCsArt.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/0forGeneralsCsArt.big",
+     "size": 587225505
+    },
+    {
+     "path": "0forGeneralsCsAudio.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/0forGeneralsCsAudio.big",
+     "size": 90010541
+    },
+    {
+     "path": "0forGeneralsCsEnglish.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/0forGeneralsCsEnglish.big",
+     "size": 408804099
+    },
+    {
+     "path": "0forGeneralsCsHDCB.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/0forGeneralsCsHDCB.big",
+     "size": 58
+    },
+    {
+     "path": "0forGeneralsCsINI.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/0forGeneralsCsINI.big",
+     "size": 31607548
+    },
+    {
+     "path": "0forGeneralsCsMaps.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/0forGeneralsCsMaps.big",
+     "size": 66652948
+    },
+    {
+     "path": "0forGeneralsCsShaders.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/0forGeneralsCsShaders.big",
+     "size": 2140
+    },
+    {
+     "path": "0forGeneralsCsWindow.big",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/0forGeneralsCsWindow.big",
+     "size": 2850169
+    },
+    {
+     "path": "Data/generals.str",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/generals.str",
+     "size": 632384
+    },
+    {
+     "path": "Data/Movies/China01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/China01_Final_00s.bik",
+     "size": 9462664
+    },
+    {
+     "path": "Data/Movies/China02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/China02_Final_00s.bik",
+     "size": 9416184
+    },
+    {
+     "path": "Data/Movies/China03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/China03_Final_00s.bik",
+     "size": 9466800
+    },
+    {
+     "path": "Data/Movies/China04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/China04_Final_00s.bik",
+     "size": 9304904
+    },
+    {
+     "path": "Data/Movies/China05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/China05_Final_00s.bik",
+     "size": 9434164
+    },
+    {
+     "path": "Data/Movies/China06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/China06_Final_00s.bik",
+     "size": 9484312
+    },
+    {
+     "path": "Data/Movies/China07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/China07_Final_00s.bik",
+     "size": 9480224
+    },
+    {
+     "path": "Data/Movies/CHINA_end.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/CHINA_end.bik",
+     "size": 21096880
+    },
+    {
+     "path": "Data/Movies/CHINA_end640.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/CHINA_end640.bik",
+     "size": 16030972
+    },
+    {
+     "path": "Data/Movies/GC_Background.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GC_Background.bik",
+     "size": 149700
+    },
+    {
+     "path": "Data/Movies/GLA01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA01_Final_00s.bik",
+     "size": 9380716
+    },
+    {
+     "path": "Data/Movies/GLA02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA02_Final_00s.bik",
+     "size": 9434596
+    },
+    {
+     "path": "Data/Movies/GLA03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA03_Final_00s.bik",
+     "size": 9366612
+    },
+    {
+     "path": "Data/Movies/GLA04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA04_Final_00s.bik",
+     "size": 9479028
+    },
+    {
+     "path": "Data/Movies/GLA05_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA05_Final_00s.bik",
+     "size": 9476400
+    },
+    {
+     "path": "Data/Movies/GLA06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA06_Final_00s.bik",
+     "size": 9380596
+    },
+    {
+     "path": "Data/Movies/GLA07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA07_Final_00s.bik",
+     "size": 9314264
+    },
+    {
+     "path": "Data/Movies/GLA08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA08_Final_00s.bik",
+     "size": 9454488
+    },
+    {
+     "path": "Data/Movies/GLA_end.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA_end.bik",
+     "size": 18464604
+    },
+    {
+     "path": "Data/Movies/GLA_end640.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/GLA_end640.bik",
+     "size": 14030116
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenVladimirLeft.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/PortraitRuGenVladimirLeft.bik",
+     "size": 351844
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenVladimirRight.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/PortraitRuGenVladimirRight.bik",
+     "size": 352608
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenYuriLeft.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/PortraitRuGenYuriLeft.bik",
+     "size": 351604
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenYuriRight.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/PortraitRuGenYuriRight.bik",
+     "size": 351928
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenZofiaLeft.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/PortraitRuGenZofiaLeft.bik",
+     "size": 352368
+    },
+    {
+     "path": "Data/Movies/PortraitRuGenZofiaRight.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/PortraitRuGenZofiaRight.bik",
+     "size": 353100
+    },
+    {
+     "path": "Data/Movies/RuGenLeft.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/RuGenLeft.bik",
+     "size": 346356
+    },
+    {
+     "path": "Data/Movies/RuGenRight.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/RuGenRight.bik",
+     "size": 347156
+    },
+    {
+     "path": "Data/Movies/Training_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/Training_Final_00s.bik",
+     "size": 9497308
+    },
+    {
+     "path": "Data/Movies/USA01_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA01_Final_00s.bik",
+     "size": 9440016
+    },
+    {
+     "path": "Data/Movies/USA02_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA02_Final_00s.bik",
+     "size": 9484920
+    },
+    {
+     "path": "Data/Movies/USA03_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA03_Final_00s.bik",
+     "size": 9358748
+    },
+    {
+     "path": "Data/Movies/USA04_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA04_Final_00s.bik",
+     "size": 9416664
+    },
+    {
+     "path": "Data/Movies/USA06_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA06_Final_00s.bik",
+     "size": 9258892
+    },
+    {
+     "path": "Data/Movies/USA07_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA07_Final_00s.bik",
+     "size": 9466124
+    },
+    {
+     "path": "Data/Movies/USA08_Final_00s.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA08_Final_00s.bik",
+     "size": 9420052
+    },
+    {
+     "path": "Data/Movies/USA_end.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA_end.bik",
+     "size": 20857148
+    },
+    {
+     "path": "Data/Movies/USA_end640.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/USA_end640.bik",
+     "size": 15464260
+    },
+    {
+     "path": "Data/Movies/VS_small.bik",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Movies/VS_small.bik",
+     "size": 310128
+    },
+    {
+     "path": "Data/Scripts/map/MapPlayerList.scb",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Scripts/map/MapPlayerList.scb",
+     "size": 3994
+    },
+    {
+     "path": "Data/Scripts/map/NightGLight.jpg",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Scripts/map/NightGLight.jpg",
+     "size": 75296
+    },
+    {
+     "path": "Data/Scripts/map/Rain.scb",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Scripts/map/Rain.scb",
+     "size": 2468
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Scripts/MultiplayerScripts.scb",
+     "size": 14841
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Scripts/Scripts.ini",
+     "size": 71029
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/forgenerals/forgeneralscs-individual-files/Data/Scripts/SkirmishScripts.scb",
+     "size": 2608189
+    }
+   ]
+  },
+  {
+   "id": "patch-12-project",
+   "name": "Patch 1.2 Project",
+   "version": "1.2.04",
+   "badge": "Balance • Untested",
+   "description": "Balance and bug fixes for Zero Hour, small download. Untested on Android yet.",
+   "descriptionAr": "توازن وإصلاح أخطاء لزيرو آور، تحميل صغير. غير مختبر على أندرويد بعد.",
+   "folder": "Patch 1.2 Project",
+   "size": 23685272,
+   "files": [
+    {
+     "path": "Art/W3D/ABNukeMissle.W3D",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Art/W3D/ABNukeMissle.W3D",
+     "size": 9429
+    },
+    {
+     "path": "Art/W3D/ABNukeSilo_ROT.W3D",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Art/W3D/ABNukeSilo_ROT.W3D",
+     "size": 472
+    },
+    {
+     "path": "Data/generals.str",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/generals.str",
+     "size": 648849
+    },
+    {
+     "path": "Data/INI/Armor.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Armor.ini",
+     "size": 72056
+    },
+    {
+     "path": "Data/INI/CommandButton.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/CommandButton.ini",
+     "size": 369107
+    },
+    {
+     "path": "Data/INI/CommandSet.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/CommandSet.ini",
+     "size": 148781
+    },
+    {
+     "path": "Data/INI/Crate.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Crate.ini",
+     "size": 23037
+    },
+    {
+     "path": "Data/INI/DamageFX.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/DamageFX.ini",
+     "size": 24621
+    },
+    {
+     "path": "Data/INI/Default/AIData.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Default/AIData.ini",
+     "size": 63745
+    },
+    {
+     "path": "Data/INI/Default/Object.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Default/Object.ini",
+     "size": 5543
+    },
+    {
+     "path": "Data/INI/FXList.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/FXList.ini",
+     "size": 200864
+    },
+    {
+     "path": "Data/INI/GameData.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/GameData.ini",
+     "size": 21672
+    },
+    {
+     "path": "Data/INI/Locomotor.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Locomotor.ini",
+     "size": 266820
+    },
+    {
+     "path": "Data/INI/multiplayer.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/multiplayer.ini",
+     "size": 2721
+    },
+    {
+     "path": "Data/INI/Object/AirforceGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/AirforceGeneral.ini",
+     "size": 706481
+    },
+    {
+     "path": "Data/INI/Object/AmericaAir.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/AmericaAir.ini",
+     "size": 115741
+    },
+    {
+     "path": "Data/INI/Object/AmericaCINEUnit.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/AmericaCINEUnit.ini",
+     "size": 294706
+    },
+    {
+     "path": "Data/INI/Object/AmericaInfantry.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/AmericaInfantry.ini",
+     "size": 68784
+    },
+    {
+     "path": "Data/INI/Object/AmericaMiscUnit.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/AmericaMiscUnit.ini",
+     "size": 73754
+    },
+    {
+     "path": "Data/INI/Object/AmericaVehicle.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/AmericaVehicle.ini",
+     "size": 98693
+    },
+    {
+     "path": "Data/INI/Object/BossGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/BossGeneral.ini",
+     "size": 753959
+    },
+    {
+     "path": "Data/INI/Object/ChemicalGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/ChemicalGeneral.ini",
+     "size": 738730
+    },
+    {
+     "path": "Data/INI/Object/ChinaAir.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/ChinaAir.ini",
+     "size": 42435
+    },
+    {
+     "path": "Data/INI/Object/ChinaCINEUnit.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/ChinaCINEUnit.ini",
+     "size": 120188
+    },
+    {
+     "path": "Data/INI/Object/ChinaInfantry.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/ChinaInfantry.ini",
+     "size": 52245
+    },
+    {
+     "path": "Data/INI/Object/ChinaMiscUnit.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/ChinaMiscUnit.ini",
+     "size": 30576
+    },
+    {
+     "path": "Data/INI/Object/ChinaVehicle.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/ChinaVehicle.ini",
+     "size": 101513
+    },
+    {
+     "path": "Data/INI/Object/CivilianBuilding.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/CivilianBuilding.ini",
+     "size": 1328516
+    },
+    {
+     "path": "Data/INI/Object/CivilianUnit.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/CivilianUnit.ini",
+     "size": 595350
+    },
+    {
+     "path": "Data/INI/Object/DemoGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/DemoGeneral.ini",
+     "size": 771368
+    },
+    {
+     "path": "Data/INI/Object/FactionBuilding.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/FactionBuilding.ini",
+     "size": 1370384
+    },
+    {
+     "path": "Data/INI/Object/GC_Chem_GLABuildings.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GC_Chem_GLABuildings.ini",
+     "size": 259845
+    },
+    {
+     "path": "Data/INI/Object/GC_Chem_GLASystem.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GC_Chem_GLASystem.ini",
+     "size": 8395
+    },
+    {
+     "path": "Data/INI/Object/GC_Chem_GLAUnits.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GC_Chem_GLAUnits.ini",
+     "size": 129106
+    },
+    {
+     "path": "Data/INI/Object/GC_Slth_GLABuildings.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GC_Slth_GLABuildings.ini",
+     "size": 265470
+    },
+    {
+     "path": "Data/INI/Object/GC_Slth_GLAUnits.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GC_Slth_GLAUnits.ini",
+     "size": 250629
+    },
+    {
+     "path": "Data/INI/Object/GLAAir.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GLAAir.ini",
+     "size": 8859
+    },
+    {
+     "path": "Data/INI/Object/GLACINEUnit.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GLACINEUnit.ini",
+     "size": 324178
+    },
+    {
+     "path": "Data/INI/Object/GLAInfantry.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GLAInfantry.ini",
+     "size": 137507
+    },
+    {
+     "path": "Data/INI/Object/GLAMiscUnit.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GLAMiscUnit.ini",
+     "size": 5637
+    },
+    {
+     "path": "Data/INI/Object/GLAVehicle.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/GLAVehicle.ini",
+     "size": 244156
+    },
+    {
+     "path": "Data/INI/Object/Hulk.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/Hulk.ini",
+     "size": 53527
+    },
+    {
+     "path": "Data/INI/Object/InfantryGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/InfantryGeneral.ini",
+     "size": 596765
+    },
+    {
+     "path": "Data/INI/Object/LaserGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/LaserGeneral.ini",
+     "size": 759905
+    },
+    {
+     "path": "Data/INI/Object/NatureProp.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/NatureProp.ini",
+     "size": 123941
+    },
+    {
+     "path": "Data/INI/Object/NukeGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/NukeGeneral.ini",
+     "size": 632675
+    },
+    {
+     "path": "Data/INI/Object/SpecialPowerObjects.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/SpecialPowerObjects.ini",
+     "size": 18848
+    },
+    {
+     "path": "Data/INI/Object/StealthGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/StealthGeneral.ini",
+     "size": 750073
+    },
+    {
+     "path": "Data/INI/Object/SuperWeaponGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/SuperWeaponGeneral.ini",
+     "size": 786887
+    },
+    {
+     "path": "Data/INI/Object/System.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/System.ini",
+     "size": 90566
+    },
+    {
+     "path": "Data/INI/Object/TankGeneral.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/TankGeneral.ini",
+     "size": 616001
+    },
+    {
+     "path": "Data/INI/Object/TechBuildings.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/TechBuildings.ini",
+     "size": 33669
+    },
+    {
+     "path": "Data/INI/Object/WeaponObjects.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Object/WeaponObjects.ini",
+     "size": 204474
+    },
+    {
+     "path": "Data/INI/ObjectCreationList.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/ObjectCreationList.ini",
+     "size": 304226
+    },
+    {
+     "path": "Data/INI/ParticleSystem.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/ParticleSystem.ini",
+     "size": 1725750
+    },
+    {
+     "path": "Data/INI/PlayerTemplate.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/PlayerTemplate.ini",
+     "size": 22451
+    },
+    {
+     "path": "Data/INI/Science.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Science.ini",
+     "size": 29468
+    },
+    {
+     "path": "Data/INI/SoundEffects.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/SoundEffects.ini",
+     "size": 165435
+    },
+    {
+     "path": "Data/INI/SpecialPower.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/SpecialPower.ini",
+     "size": 47758
+    },
+    {
+     "path": "Data/INI/Upgrade.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Upgrade.ini",
+     "size": 24376
+    },
+    {
+     "path": "Data/INI/Voice.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Voice.ini",
+     "size": 122534
+    },
+    {
+     "path": "Data/INI/Weapon.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/INI/Weapon.ini",
+     "size": 457521
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/Scripts/MultiplayerScripts.scb",
+     "size": 10381
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/Scripts/Scripts.ini",
+     "size": 71029
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Data/Scripts/SkirmishScripts.scb",
+     "size": 2286051
+    },
+    {
+     "path": "Maps/GC_AirGeneral/GC_AirGeneral.map",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_AirGeneral/GC_AirGeneral.map",
+     "size": 551704
+    },
+    {
+     "path": "Maps/GC_AirGeneral/map.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_AirGeneral/map.ini",
+     "size": 3474
+    },
+    {
+     "path": "Maps/GC_ChemGeneral/GC_ChemGeneral.map",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_ChemGeneral/GC_ChemGeneral.map",
+     "size": 277327
+    },
+    {
+     "path": "Maps/GC_ChemGeneral/map.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_ChemGeneral/map.ini",
+     "size": 5479
+    },
+    {
+     "path": "Maps/GC_ChinaBoss/GC_ChinaBoss.map",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_ChinaBoss/GC_ChinaBoss.map",
+     "size": 399905
+    },
+    {
+     "path": "Maps/GC_ChinaBoss/map.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_ChinaBoss/map.ini",
+     "size": 14971
+    },
+    {
+     "path": "Maps/GC_LaserGeneral/GC_LaserGeneral.map",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_LaserGeneral/GC_LaserGeneral.map",
+     "size": 274735
+    },
+    {
+     "path": "Maps/GC_LaserGeneral/map.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_LaserGeneral/map.ini",
+     "size": 5109
+    },
+    {
+     "path": "Maps/GC_NukeGeneral/GC_NukeGeneral.map",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_NukeGeneral/GC_NukeGeneral.map",
+     "size": 279902
+    },
+    {
+     "path": "Maps/GC_NukeGeneral/map.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_NukeGeneral/map.ini",
+     "size": 2563
+    },
+    {
+     "path": "Maps/GC_Stealth/GC_Stealth.map",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_Stealth/GC_Stealth.map",
+     "size": 240385
+    },
+    {
+     "path": "Maps/GC_Stealth/map.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_Stealth/map.ini",
+     "size": 3075
+    },
+    {
+     "path": "Maps/GC_SuperWeaponsGeneral/GC_SuperWeaponsGeneral.map",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_SuperWeaponsGeneral/GC_SuperWeaponsGeneral.map",
+     "size": 219057
+    },
+    {
+     "path": "Maps/GC_SuperWeaponsGeneral/map.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_SuperWeaponsGeneral/map.ini",
+     "size": 2566
+    },
+    {
+     "path": "Maps/GC_TankGeneral/GC_TankGeneral.map",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_TankGeneral/GC_TankGeneral.map",
+     "size": 448430
+    },
+    {
+     "path": "Maps/GC_TankGeneral/map.ini",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Maps/GC_TankGeneral/map.ini",
+     "size": 2341
+    },
+    {
+     "path": "Window/Menus/LanMapSelectMenu.wnd",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Window/Menus/LanMapSelectMenu.wnd",
+     "size": 68079
+    },
+    {
+     "path": "Window/Menus/MapSelectMenu.wnd",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Window/Menus/MapSelectMenu.wnd",
+     "size": 60551
+    },
+    {
+     "path": "Window/Menus/SkirmishMapSelectMenu.wnd",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Window/Menus/SkirmishMapSelectMenu.wnd",
+     "size": 68267
+    },
+    {
+     "path": "Window/Menus/WOLMapSelectMenu.wnd",
+     "url": "https://gen.insave.ovh/zhpatch12/patch12-individual-files/Window/Menus/WOLMapSelectMenu.wnd",
+     "size": 68119
+    }
+   ]
+  },
+  {
+   "id": "improved-ai",
+   "name": "Improved AI",
+   "version": "1.2",
+   "badge": "AI • Untested",
+   "description": "Smarter and harder computer enemy, very small download. Untested on Android yet.",
+   "descriptionAr": "عدو كمبيوتر أذكى وأصعب، تحميل صغير جداً. غير مختبر على أندرويد بعد.",
+   "folder": "Improved AI",
+   "size": 3353976,
+   "files": [
+    {
+     "path": "Data/INI/Default/AIData.ini",
+     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/INI/Default/AIData.ini",
+     "size": 63180
+    },
+    {
+     "path": "Data/INI/Default/CommandButton.ini",
+     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/INI/Default/CommandButton.ini",
+     "size": 352457
+    },
+    {
+     "path": "Data/INI/Default/CommandSet.ini",
+     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/INI/Default/CommandSet.ini",
+     "size": 144877
+    },
+    {
+     "path": "Data/INI/Default/Weapon.ini",
+     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/INI/Default/Weapon.ini",
+     "size": 419311
+    },
+    {
+     "path": "Data/Scripts/MultiplayerScripts.scb",
+     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/Scripts/MultiplayerScripts.scb",
+     "size": 10381
+    },
+    {
+     "path": "Data/Scripts/Scripts.ini",
+     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/Scripts/Scripts.ini",
+     "size": 68743
+    },
+    {
+     "path": "Data/Scripts/SkirmishScripts.scb",
+     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/Scripts/SkirmishScripts.scb",
+     "size": 2295027
     }
    ]
   }
