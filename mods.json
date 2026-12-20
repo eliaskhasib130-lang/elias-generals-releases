@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "mods": [
   {
    "id": "shockwave",
@@ -6053,6 +6053,44 @@
      "size": 2295027
     }
    ]
+  }
+ ],
+ "mixingPacks": [
+  {
+   "id": "mix-contra-x-rotr",
+   "name": "Mixing Pack: Contra X + Rise of the Reds",
+   "version": "building (Contra X Beta 2 Patch 1 + RotR 1.87 PB2.0)",
+   "description": "Small shared logic pack. Not ready yet.",
+   "folder": "Mixing Contra X + Rise of the Reds",
+   "archiveUrl": "",
+   "archiveSize": 0,
+   "sha256": "",
+   "mixingMods": "contra-x+rotr",
+   "status": "building"
+  },
+  {
+   "id": "mix-shockwave-rotr",
+   "name": "Mixing Pack: ShockWave + Rise of the Reds",
+   "version": "building (ShockWave 1.201 + RotR 1.87 PB2.0)",
+   "description": "Small shared logic pack. Not ready yet.",
+   "folder": "Mixing ShockWave + Rise of the Reds",
+   "archiveUrl": "",
+   "archiveSize": 0,
+   "sha256": "",
+   "mixingMods": "shockwave+rotr",
+   "status": "building"
+  },
+  {
+   "id": "mix-contra-x-shockwave",
+   "name": "Mixing Pack: Contra X + ShockWave",
+   "version": "building (Contra X Beta 2 Patch 1 + ShockWave 1.201)",
+   "description": "Small shared logic pack. Not ready yet.",
+   "folder": "Mixing Contra X + ShockWave",
+   "archiveUrl": "",
+   "archiveSize": 0,
+   "sha256": "",
+   "mixingMods": "contra-x+shockwave",
+   "status": "building"
   }
  ]
 }
