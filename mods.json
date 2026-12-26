@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 10,
  "mods": [
   {
    "id": "shockwave",
@@ -65,6 +65,17 @@
        "size": 24
       }
      ]
+    },
+    {
+     "id": "shockwave-remastered-extra",
+     "name": "ShockWave Remastered Extra Files",
+     "version": "Untested",
+     "badge": "Add-on • Untested",
+     "description": "Extra files for ShockWave Remastered. Needs ShockWave. Untested on Android yet.",
+     "descriptionAr": "ملفات إضافية لشوك ويف ريماسترد. يحتاج شوك ويف. غير مختبر على أندرويد بعد.",
+     "folder": "ShockWave Remastered Extra",
+     "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/shockwave.Remastered.zip",
+     "archiveSize": 172113955
     }
    ]
   },
@@ -545,6 +556,19 @@
      "path": "Data/Scripts/SkirmishScripts.scb",
      "url": "https://gen.insave.ovh/teod/teod-individual-files/Data/Scripts/SkirmishScripts.scb",
      "size": 1011831
+    }
+   ],
+   "addons": [
+    {
+     "id": "teod-ini-fix",
+     "name": "TEOD INI Fix",
+     "version": "Untested",
+     "badge": "Add-on • Untested",
+     "description": "INI fix for The End of Days. Needs The End of Days. Untested on Android yet.",
+     "descriptionAr": "إصلاح INI لمود نهاية الأيام. يحتاج المود الأساسي. غير مختبر على أندرويد بعد.",
+     "folder": "TEOD INI Fix",
+     "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/TEOD_INI.zip",
+     "archiveSize": 1695823
     }
    ]
   },
@@ -6008,51 +6032,420 @@
    ]
   },
   {
-   "id": "improved-ai",
-   "name": "Improved AI",
-   "version": "1.2",
-   "badge": "AI • Untested",
-   "description": "Smarter and harder computer enemy, very small download. Untested on Android yet.",
-   "descriptionAr": "عدو كمبيوتر أذكى وأصعب، تحميل صغير جداً. غير مختبر على أندرويد بعد.",
-   "folder": "Improved AI",
-   "size": 3353976,
-   "files": [
+   "id": "a-global-crisis",
+   "name": "A Global Crisis",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "A Global Crisis mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود A Global Crisis. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "A Global Crisis",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/A.GLOBAL.CRISIS.zip",
+   "archiveSize": 402023005
+  },
+  {
+   "id": "act-of-war",
+   "name": "Act of War",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Act of War mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Act of War. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Act of War",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/actofwar.rar",
+   "archiveSize": 137608341
+  },
+  {
+   "id": "all-stars",
+   "name": "All Stars",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "All Stars mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود All Stars. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "All Stars",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/All.Stars.mod.zip",
+   "archiveSize": 286502969
+  },
+  {
+   "id": "apocalyptic-old",
+   "name": "Apocalyptic (old)",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Apocalyptic (old) mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Apocalyptic (old). غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Apocalyptic (old)",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/APOCLIPTIC.zip",
+   "archiveSize": 736482543
+  },
+  {
+   "id": "armageddon",
+   "name": "Armageddon",
+   "version": "Untested",
+   "badge": "Add-on • Untested",
+   "description": "Armageddon mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Armageddon. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Armageddon",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Armageddon.zip",
+   "archiveSize": 2381798
+  },
+  {
+   "id": "biohazard-r",
+   "name": "Biohazard R",
+   "version": "V2",
+   "badge": "Total conversion • Untested",
+   "description": "Biohazard R mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Biohazard R. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Biohazard R",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Biohazard.R-V2.1.zip",
+   "archiveSize": 508879169
+  },
+  {
+   "id": "cnc-europe",
+   "name": "CNC Europe",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "CNC Europe mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود CNC Europe. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "CNC Europe",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/cnceurope.rar",
+   "archiveSize": 115388015
+  },
+  {
+   "id": "cnc-holland",
+   "name": "CNC Holland",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "CNC Holland mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود CNC Holland. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "CNC Holland",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/cncholland.rar",
+   "archiveSize": 126385678
+  },
+  {
+   "id": "cold-war-ghost",
+   "name": "Cold War",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Cold War mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Cold War. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Cold War",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ColdWar.zip",
+   "archiveSize": 868741874
+  },
+  {
+   "id": "contra-006",
+   "name": "Contra 006",
+   "version": "006",
+   "badge": "Total conversion • Untested",
+   "description": "Contra 006 mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Contra 006. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Contra 006",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Contra.6.zip",
+   "archiveSize": 153545488
+  },
+  {
+   "id": "contra-007",
+   "name": "Contra 007",
+   "version": "007",
+   "badge": "Total conversion • Untested",
+   "description": "Contra 007 mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Contra 007. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Contra 007",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Contra007.mod.1.zip",
+   "archiveSize": 601072923
+  },
+  {
+   "id": "contra-008",
+   "name": "Contra 008",
+   "version": "008",
+   "badge": "Total conversion • Untested",
+   "description": "Contra 008 mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Contra 008. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Contra 008",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Contra.8.zip",
+   "archiveSize": 729092688
+  },
+  {
+   "id": "contra-009-final",
+   "name": "Contra 009 Final",
+   "version": "009 Final",
+   "badge": "Total conversion • Untested",
+   "description": "Contra 009 Final mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Contra 009 Final. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Contra 009 Final",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Contra009Final.zip",
+   "archiveSize": 903624239
+  },
+  {
+   "id": "crash-of-war",
+   "name": "Crash of War",
+   "version": "V0.7.3",
+   "badge": "Total conversion • Untested",
+   "description": "Crash of War mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Crash of War. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Crash of War",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/CrashOfWarV073.zip",
+   "archiveSize": 1146563261
+  },
+  {
+   "id": "destructive-forces",
+   "name": "Destructive Forces",
+   "version": "V1.4b",
+   "badge": "Total conversion • Untested",
+   "description": "Destructive Forces mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Destructive Forces. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Destructive Forces",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Destructive_Forces_V1.4b.zip",
+   "archiveSize": 106704729
+  },
+  {
+   "id": "dutch-forces",
+   "name": "Dutch Forces",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Dutch Forces mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Dutch Forces. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Dutch Forces",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/DutchForces.zip",
+   "archiveSize": 263062281
+  },
+  {
+   "id": "elite-hunter",
+   "name": "Elite Hunter",
+   "version": "v0.8.4",
+   "badge": "Total conversion • Untested • Russian",
+   "description": "Elite Hunter mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Elite Hunter. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Elite Hunter",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Elite_Hunter_ModZH_v.0.8.4.zip",
+   "archiveSize": 72978899
+  },
+  {
+   "id": "red-alert-zero-hour",
+   "name": "Red Alert Zero Hour",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Red Alert Zero Hour mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Red Alert Zero Hour. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Red Alert Zero Hour",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/General.zero.hour.Red.Alert.zip",
+   "archiveSize": 1486234192
+  },
+  {
+   "id": "russian-army",
+   "name": "Russian Army",
+   "version": "Untested",
+   "badge": "Add-on • Untested",
+   "description": "Russian Army mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Russian Army. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Russian Army",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Generals.Russian.army.mod.big",
+   "archiveSize": 229087082
+  },
+  {
+   "id": "generals-symbioz",
+   "name": "Generals SymBioz",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Generals SymBioz mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Generals SymBioz. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Generals SymBioz",
+   "archives": [
     {
-     "path": "Data/INI/Default/AIData.ini",
-     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/INI/Default/AIData.ini",
-     "size": 63180
+     "url": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Generals.SymBioz.part.1.zip",
+     "size": 1147199045
     },
     {
-     "path": "Data/INI/Default/CommandButton.ini",
-     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/INI/Default/CommandButton.ini",
-     "size": 352457
-    },
-    {
-     "path": "Data/INI/Default/CommandSet.ini",
-     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/INI/Default/CommandSet.ini",
-     "size": 144877
-    },
-    {
-     "path": "Data/INI/Default/Weapon.ini",
-     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/INI/Default/Weapon.ini",
-     "size": 419311
-    },
-    {
-     "path": "Data/Scripts/MultiplayerScripts.scb",
-     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/Scripts/MultiplayerScripts.scb",
-     "size": 10381
-    },
-    {
-     "path": "Data/Scripts/Scripts.ini",
-     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/Scripts/Scripts.ini",
-     "size": 68743
-    },
-    {
-     "path": "Data/Scripts/SkirmishScripts.scb",
-     "url": "https://gen.insave.ovh/improved-ai/Improved%20AI%201.2/Data/Scripts/SkirmishScripts.scb",
-     "size": 2295027
+     "url": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Generals.SymBioz.part.2.zip",
+     "size": 1262767141
     }
-   ]
+   ],
+   "archiveSize": 2409966186
+  },
+  {
+   "id": "silent-killer",
+   "name": "Silent Killer",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Silent Killer mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Silent Killer. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Silent Killer",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Generals.Zero.Hour.Silent.Killer.zip",
+   "archiveSize": 608941007
+  },
+  {
+   "id": "generals-2-beta",
+   "name": "Generals 2 Beta",
+   "version": "v1.5 EN",
+   "badge": "Total conversion • Untested",
+   "description": "Generals 2 Beta mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Generals 2 Beta. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Generals 2 Beta",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Generals2_MOD_beta_v1.5EN.zip",
+   "archiveSize": 619497683
+  },
+  {
+   "id": "joint-korean-mod",
+   "name": "Joint Korean Mod",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Joint Korean Mod mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Joint Korean Mod. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Joint Korean Mod",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/jointCwcRe.zip",
+   "archiveSize": 1260535410
+  },
+  {
+   "id": "korean-war-2",
+   "name": "Korean War 2",
+   "version": "V021",
+   "badge": "Total conversion • Untested",
+   "description": "Korean War 2 mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Korean War 2. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Korean War 2",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/KoreanWar2V021.zip",
+   "archiveSize": 377552429
+  },
+  {
+   "id": "light-of-five-stars",
+   "name": "Light of Five Stars",
+   "version": "V189",
+   "badge": "Total conversion • Untested",
+   "description": "Light of Five Stars mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Light of Five Stars. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Light of Five Stars",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/LightOfFiveStarsV189.zip",
+   "archiveSize": 656631577
+  },
+  {
+   "id": "matrix",
+   "name": "Matrix",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Matrix mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Matrix. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Matrix",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Matrix.1.rar",
+   "archiveSize": 23951723
+  },
+  {
+   "id": "project-x-remastered",
+   "name": "Project X Remastered",
+   "version": "Final",
+   "badge": "Total conversion • Untested",
+   "description": "Project X Remastered mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Project X Remastered. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Project X Remastered",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ProjectXRemastredFinalTEST2.zip",
+   "archiveSize": 1730014198
+  },
+  {
+   "id": "reborn-08-myanmar",
+   "name": "Reborn 08 Myanmar",
+   "version": "08",
+   "badge": "Total conversion • Untested",
+   "description": "Reborn 08 Myanmar mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Reborn 08 Myanmar. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Reborn 08 Myanmar",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Reborn.08.Myanmar.Mod.zip",
+   "archiveSize": 458714345
+  },
+  {
+   "id": "reborn-v505-english",
+   "name": "Reborn V5.05 English",
+   "version": "V5.05",
+   "badge": "Total conversion • Untested",
+   "description": "Reborn V5.05 English mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Reborn V5.05 English. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Reborn V5.05 English",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/RebornV5.05_English_Bigificated.zip",
+   "archiveSize": 407311698
+  },
+  {
+   "id": "reveal",
+   "name": "Reveal",
+   "version": "V0.9.1",
+   "badge": "Total conversion • Untested",
+   "description": "Reveal mod with new generals. New generals are player-only; AI cannot play them. Untested on Android yet.",
+   "descriptionAr": "مود Reveal. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Reveal",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/RevealModZH091.2.zip",
+   "archiveSize": 10384985
+  },
+  {
+   "id": "revolution-ghost",
+   "name": "Revolution",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Revolution mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Revolution. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Revolution",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Revolution.4.zip",
+   "archiveSize": 1870004690
+  },
+  {
+   "id": "specter",
+   "name": "Specter",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Specter mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Specter. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Specter",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Specter01753.zip",
+   "archiveSize": 506285879
+  },
+  {
+   "id": "star-wars-swsb",
+   "name": "Star Wars",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Star Wars mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Star Wars. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Star Wars",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/SWSB_MOD_PACKED.2.zip",
+   "archiveSize": 399439498
+  },
+  {
+   "id": "vietnam-glory-obscured",
+   "name": "Vietnam Glory Obscured",
+   "version": "Untested",
+   "badge": "Total conversion • Untested",
+   "description": "Vietnam Glory Obscured mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Vietnam Glory Obscured. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Vietnam Glory Obscured",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/vgo.rar",
+   "archiveSize": 339825358
+  },
+  {
+   "id": "zero-hour-escalated-30",
+   "name": "Zero Hour Escalated 3.0",
+   "version": "3.0",
+   "badge": "Total conversion • Untested",
+   "description": "Zero Hour Escalated 3.0 mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Zero Hour Escalated 3.0. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Zero Hour Escalated 3.0",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/Zero_Hour_Escalated_3.0.zip",
+   "archiveSize": 419880063
+  },
+  {
+   "id": "zero-hour-escalated-712",
+   "name": "Zero Hour Escalated 7.1.2",
+   "version": "7.1.2",
+   "badge": "Total conversion • Untested",
+   "description": "Zero Hour Escalated 7.1.2 mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Zero Hour Escalated 7.1.2. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Zero Hour Escalated 7.1.2",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ZeroHourEscalated_7.1.2.zip",
+   "archiveSize": 117206573
+  },
+  {
+   "id": "anime-gui",
+   "name": "Anime GUI",
+   "version": "Untested",
+   "badge": "UI add-on • Untested",
+   "description": "Anime GUI mod. Untested on Android yet. Both players need the same mod version for LAN.",
+   "descriptionAr": "مود Anime GUI. غير مختبر على أندرويد بعد. يحتاج اللاعبان نفس نسخة المود للعب LAN.",
+   "folder": "Anime GUI",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/mods/ZH_AnimeGUIUS_update.rar",
+   "archiveSize": 23838471
   }
  ],
  "mixingPacks": [
