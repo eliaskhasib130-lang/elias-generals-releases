@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "mods": [
   {
    "id": "shockwave",
@@ -7403,14 +7403,14 @@
   {
    "id": "mix-shockwave-contra-006",
    "name": "Mixing Pack: ShockWave + Contra 006",
-   "version": "4.0 (ShockWave 1.201 + Contra 006 006)",
+   "version": "7.0 (ShockWave 1.201 + Contra 006 006)",
    "description": "Shared logic and UI art pack, every army of both mods. Both players need this exact pack. Untested.",
    "descriptionAr": "حزمة منطق وصور واجهة مشتركة، كل جيوش المودين. يحتاج اللاعبان نفس الحزمة بالضبط. غير مختبرة.",
    "folder": "Mixing ShockWave + Contra 006",
-   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/Mixing_mod/Mixing-ShockWave-Contra006-v4.zip",
-   "archiveSize": 22677608,
-   "sha256": "1ff9c969a4c4b00d2810c323867a48aad507dc244726c45b4380b5f975e515f2",
-   "bigSha256": "81ab8444467ab4ce5ad04cd078b5a79cf82cf71568be86b23bfc6e9303fd75c5",
+   "archiveUrl": "https://github.com/eliaskhasib130-lang/elias-generals-releases/releases/download/Mixing_mod/Mixing-ShockWave-Contra006-v7.zip",
+   "archiveSize": 26104720,
+   "sha256": "94b13aa9107d3ea8084a2f93588711c2d5763fbd8f17f2c843919db622ea8afe",
+   "bigSha256": "7df26b6a50dd4dab907058f65d24bdc0ceb1b66fb9c39825e9e846e215408ae0",
    "mixingMods": "shockwave+contra-006",
    "status": "ready"
   },
